@@ -6,8 +6,12 @@ import torch
 from PIL import Image
 from main import instantiate_from_config
 from ldm.models.diffusion.ddim import DDIMSampler
-import ipdb
 from einops import rearrange
+
+import json
+import random
+import time
+
 
 def get_parser(**parser_kwargs):
     def str2bool(v):
@@ -104,6 +108,7 @@ def get_parser(**parser_kwargs):
         default=0,
         help="Used GPU ID",
     )
+    parser.add_argument("--seed", type=int, default=42)
     return parser
 
 
@@ -134,23 +139,51 @@ def predict_from_zero_blend(dataLoader):
             Image.fromarray(result.astype(np.uint8)).save(outpath)
 
 # 以masked_image为条件，用随机隐变量生成结果
-def predict_from_real_resize(dataLoader):
-    for batch_idx,batch in tqdm(enumerate(dataLoader)):
-        batch_size = dataLoader.batch_size
-        x_samples_ddim = model.get_samples(batch, batch_size, ddim_steps=opt.steps)
-        predicted_image = torch.clamp((x_samples_ddim+1.0)/2.0,
-                                        min=0.0, max=1.0)
-        predicted_image = predicted_image.cpu().numpy().transpose(0,2,3,1)*255
+# Phase 1 inference patch
+def phase1_start_image():
+    if device.type == "cuda":
+        torch.cuda.synchronize(device)
+        torch.cuda.reset_peak_memory_stats(device)
+    return time.perf_counter()
 
-        for index in range(batch_size):
-            path = batch['background_path'][index]
-            result = predicted_image[index]
-            path_new = "{}_{}_{}_{}.jpg".format(batch["intensity"][index],
-                                 batch["wind"][index],
-                                 os.path.split(batch["background_path"][index])[-1][:-4],
-                                 os.path.split(batch["rain_layer_path"][index])[-1][:-4])
-            outpath = os.path.join(outdir,path_new)
-            Image.fromarray(result.astype(np.uint8)).save(outpath)
+
+def phase1_finish_image(path, started):
+    peak_mib = None
+    if device.type == "cuda":
+        torch.cuda.synchronize(device)
+        peak_mib = torch.cuda.max_memory_allocated(device) / (1024 ** 2)
+    run_metrics[os.path.basename(path)] = {
+        "latency_seconds": time.perf_counter() - started,
+        "peak_cuda_memory_mib": peak_mib,
+        "seed": opt.seed,
+        "steps": opt.steps,
+    }
+    temporary = metrics_path + ".tmp"
+    with open(temporary, "w", encoding="utf-8") as stream:
+        json.dump(run_metrics, stream, indent=2)
+    os.replace(temporary, metrics_path)
+
+
+def phase1_output_path(batch, index):
+    background = os.path.splitext(os.path.basename(batch["background_path"][index]))[0]
+    rain = os.path.splitext(os.path.basename(batch["rain_layer_path"][index]))[0]
+    filename = "{}_{}_{}_{}.jpg".format(batch["intensity"][index], batch["wind"][index],
+                                       background, rain)
+    return os.path.join(outdir, filename)
+
+
+def predict_from_real_resize(dataLoader):
+    for batch in tqdm(dataLoader):
+        for index in range(len(batch["background_path"])):
+            outpath = phase1_output_path(batch, index)
+            started = phase1_start_image()
+            sample = {key: value[index:index + 1] for key, value in batch.items()}
+            prediction = model.get_samples(sample, 1, ddim_steps=opt.steps)
+            prediction = torch.clamp((prediction + 1.0) / 2.0, min=0.0, max=1.0)
+            image = prediction[0].cpu().numpy().transpose(1, 2, 0) * 255
+            Image.fromarray(image.astype(np.uint8)).save(outpath)
+            phase1_finish_image(outpath, started)
+
 
 def loadImgRGB(path):
     img = Image.open(path)
@@ -166,18 +199,18 @@ def predict_from_real_crop(dataLoader):
         first_key = model.first_stage_key
         cond_key = model.cond_stage_key
         patch_size = dataLoader.dataset.size
-        for index in range(batch_size):
-            path_new = "{}_{}_{}_{}.jpg".format(batch["intensity"][index],
-                                 batch["wind"][index],
-                                 os.path.split(batch["background_path"][index])[-1][:-4],
-                                 os.path.split(batch["rain_layer_path"][index])[-1][:-4]
-                                 )
-            outpath = os.path.join(outdir,path_new)
+        for index in range(len(batch["background_path"])):
+            outpath = phase1_output_path(batch, index)
             if os.path.exists(outpath):
                 continue
+            started = phase1_start_image()
 
             background = loadImgRGB(batch["background_path"][index])
             rain_layer = loadImgRGB(batch["rain_layer_path"][index])
+            if rain_layer.shape[:2] != (patch_size, patch_size):
+                resampling = getattr(Image, "Resampling", Image)
+                rain_layer = np.array(Image.fromarray(rain_layer).resize(
+                    (patch_size, patch_size), resampling.BICUBIC))
             background = np.array(background).astype(np.float32)
             rain_layer = np.array(rain_layer).astype(np.float32)
 
@@ -254,12 +287,18 @@ def predict_from_real_crop(dataLoader):
                     
 
             Image.fromarray(rainy_image.astype(np.uint8)).save(outpath)
+            phase1_finish_image(outpath, started)
 
 
 if __name__ == "__main__":
     now = datetime.datetime.now().strftime("%Y-%m-%dT%H-%M-%S")
     parser = get_parser()
     opt, unknown = parser.parse_known_args()
+    random.seed(opt.seed)
+    np.random.seed(opt.seed)
+    torch.manual_seed(opt.seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(opt.seed)
 
     if opt.name and opt.resume:
         raise ValueError(
@@ -268,24 +307,23 @@ if __name__ == "__main__":
             "use -n/--name in combination with --resume_from_checkpoint"
         )
     if opt.resume:
+        opt.resume = os.path.normpath(opt.resume)
         if not os.path.exists(opt.resume):
             raise ValueError("Cannot find {}".format(opt.resume))
         if os.path.isfile(opt.resume):
-            paths = opt.resume.split("/")
-            # idx = len(paths)-paths[::-1].index("logs")+1
-            # logdir = "/".join(paths[:idx])
-            logdir = "/".join(paths[:-2])
             ckpt = opt.resume
+            parent = os.path.dirname(os.path.abspath(ckpt))
+            logdir = os.path.dirname(parent) if os.path.basename(parent) == "checkpoints" else parent
+            opt.ckpt = os.path.splitext(os.path.basename(ckpt))[0]
         else:
             assert os.path.isdir(opt.resume), opt.resume
-            logdir = opt.resume.rstrip("/")
-            ckpt = os.path.join(logdir, "checkpoints", "last.ckpt")
+            logdir = opt.resume
+            ckpt = os.path.join(logdir, "checkpoints", opt.ckpt + ".ckpt")
 
         opt.resume_from_checkpoint = ckpt
         base_configs = sorted(glob.glob(os.path.join(logdir, "configs/*.yaml")))
         opt.base = base_configs + opt.base
-        _tmp = logdir.split("/")
-        nowname = _tmp[-1]
+        nowname = os.path.basename(logdir)
     else:
         if opt.name:
             name = "_" + opt.name
@@ -311,21 +349,32 @@ if __name__ == "__main__":
     config = OmegaConf.merge(*configs, cli)
 
     if opt.pred:
-        config_pred = OmegaConf.load(os.path.join(opt.resume,"configs",opt.pred))
+        config_pred = OmegaConf.load(os.path.join(cfgdir, opt.pred))
         config.data = config_pred.data
+    if opt.data_root:
+        config.data.params.validation.params.data_root = opt.data_root
+    if opt.data_json:
+        config.data.params.validation.params.json_file = opt.data_json
 
     # model
     model = instantiate_from_config(config.model)
     device = torch.device("cuda",opt.gpu) if torch.cuda.is_available() else torch.device("cpu")
-    model.load_state_dict(torch.load(os.path.join(ckptdir,opt.ckpt+".ckpt"),map_location=device)["state_dict"],
+    checkpoint = opt.resume_from_checkpoint if opt.resume else os.path.join(ckptdir, opt.ckpt + ".ckpt")
+    model.load_state_dict(torch.load(checkpoint, map_location=device)["state_dict"],
                           strict=False)
-    print("Restored from "+os.path.join(ckptdir,opt.ckpt+".ckpt"))
+    print("Restored from " + checkpoint)
     model = model.to(device)
+    model.eval()
     # data
     data = instantiate_from_config(config.data)
     data.prepare_data()
     data.setup()
     os.makedirs(outdir, exist_ok=True)
+    metrics_path = os.path.join(outdir, "run_metrics.json")
+    run_metrics = {}
+    if os.path.isfile(metrics_path):
+        with open(metrics_path, encoding="utf-8") as stream:
+            run_metrics = json.load(stream)
 
 
     with torch.no_grad():

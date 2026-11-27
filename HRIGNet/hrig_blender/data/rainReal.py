@@ -6,7 +6,10 @@ from PIL import Image
 from torch.utils.data import Dataset
 from torchvision import transforms
 from skimage import color
-import ipdb
+
+# Phase 1 Pillow compatibility
+RESAMPLING = getattr(PIL.Image, "Resampling", PIL.Image)
+
 
 class RainBlenderReal(Dataset):
     def __init__(self,
@@ -35,10 +38,10 @@ class RainBlenderReal(Dataset):
         ]
 
         self.size = size
-        self.interpolation = {"linear": PIL.Image.LINEAR,
-                              "bilinear": PIL.Image.BILINEAR,
-                              "bicubic": PIL.Image.BICUBIC,
-                              "lanczos": PIL.Image.LANCZOS,
+        self.interpolation = {"linear": RESAMPLING.BILINEAR,
+                              "bilinear": RESAMPLING.BILINEAR,
+                              "bicubic": RESAMPLING.BICUBIC,
+                              "lanczos": RESAMPLING.LANCZOS,
                               }[interpolation]
 
         self.readImg = readImg
