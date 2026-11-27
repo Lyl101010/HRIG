@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "count": 400,
+  "density_counts": {
+    "light": 127,
+    "medium": 139,
+    "heavy": 134
+  },
+  "total_seconds": 60.31498336046934
+}

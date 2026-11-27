@@ -1,0 +1,13 @@
+lightning:
+  callbacks:
+    image_logger:
+      target: main.ImageLogger
+      params:
+        batch_frequency: 1000
+        max_images: 8
+        increase_log_steps: false
+  trainer:
+    benchmark: true
+    max_epochs: 100
+    accelerator: ddp
+    gpus: 0,

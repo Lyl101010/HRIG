@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "01_warm_yellow_street",
+    "scene_cn": "暖黄色灯光的城市街道",
+    "input_file": "inputs/01_warm_yellow_street.png",
+    "baseline_file": "baseline_intrinsic_weather/01_warm_yellow_street.png",
+    "source_input": "D:\\Research\\IntrinsicWeather\\outputs\\user_experiments\\暖黄色灯光的城市街道\\input.png",
+    "source_baseline": "D:\\Research\\IntrinsicWeather\\outputs\\user_experiments\\暖黄色灯光的城市街道\\forward\\final.png",
+    "intrinsic_weather_task_id": "64285d7ead3447a9881ece21693e8eb8",
+    "intrinsic_weather_prompt": "A rainy night.",
+    "size": [
+      512,
+      512
+    ],
+    "input_sha256": "fe151967b2190fe1f4cc77954f1cbef483cfc04aa4ee721e82d2b00d3c9916f6",
+    "baseline_sha256": "bcf31cdfc933966a13cc5d9e30319391040800b62caed1f802ef0ad37c0bcb57"
+  },
+  {
+    "slug": "02_modern_city_road",
+    "scene_cn": "现代城市道路与高楼",
+    "input_file": "inputs/02_modern_city_road.png",
+    "baseline_file": "baseline_intrinsic_weather/02_modern_city_road.png",
+    "source_input": "D:\\Research\\IntrinsicWeather\\outputs\\user_experiments\\现代城市道路与高楼\\input.png",
+    "source_baseline": "D:\\Research\\IntrinsicWeather\\outputs\\user_experiments\\现代城市道路与高楼\\forward\\final.png",
+    "intrinsic_weather_task_id": "3a491a00f92540c3aaaddbca09b5c3f8",
+    "intrinsic_weather_prompt": "A rainy day.",
+    "size": [
+      512,
+      512
+    ],
+    "input_sha256": "dd49e6dff506817f8eacfc409e85bd3cca84e1e0f10a83b7c8dd80d272cfa608",
+    "baseline_sha256": "3ca58d7b4338be62a6fedb3d5af28be3080f95d4841ca56d5fde8ebcb2c2027d"
+  },
+  {
+    "slug": "03_tree_lined_night_road",
+    "scene_cn": "路灯下的林荫夜间道路",
+    "input_file": "inputs/03_tree_lined_night_road.png",
+    "baseline_file": "baseline_intrinsic_weather/03_tree_lined_night_road.png",
+    "source_input": "D:\\Research\\IntrinsicWeather\\outputs\\user_experiments\\路灯下的林荫夜间道路\\input.png",
+    "source_baseline": "D:\\Research\\IntrinsicWeather\\outputs\\user_experiments\\路灯下的林荫夜间道路\\forward\\final.png",
+    "intrinsic_weather_task_id": "e47f07977e26445aa12ccef223ac9918",
+    "intrinsic_weather_prompt": "A rainy night.",
+    "size": [
+      512,
+      512
+    ],
+    "input_sha256": "99848f6fca6a12680b9e01f9a75abf255f3e3a6283218f7ffa6bb0d176db2b94",
+    "baseline_sha256": "2a5b570befd46507c055db8612f30d4ce7271ab7a93b2859d7b03feff1808d85"
+  }
+]

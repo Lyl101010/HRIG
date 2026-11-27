@@ -1,0 +1,12 @@
+data:
+  target: main.DataModuleFromConfig
+  params:
+    batch_size: 1
+    num_workers: 0
+    validation:
+      target: hrig_blender.data.rainReal.RainBlenderReal
+      params:
+        data_root: "/root/autodl-tmp/hrig_exp/phase1_3scenes"
+        json_file: "/root/autodl-tmp/hrig_exp/phase1_3scenes/infer_manifest.json"
+        size: 512
+        readImg: true

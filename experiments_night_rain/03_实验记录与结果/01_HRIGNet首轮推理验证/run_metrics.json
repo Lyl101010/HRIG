@@ -1,0 +1,56 @@
+{
+  "light_0_001_03_tree_lined_night_road_001_hri_citystreet_10mm_frame0010.jpg": {
+    "latency_seconds": 8.638129971921444,
+    "peak_cuda_memory_mib": 8579.47509765625,
+    "seed": 42,
+    "steps": 50
+  },
+  "medium_0_001_03_tree_lined_night_road_002_hri_citystreet_50mm_frame0010.jpg": {
+    "latency_seconds": 8.63546758517623,
+    "peak_cuda_memory_mib": 8583.47509765625,
+    "seed": 42,
+    "steps": 50
+  },
+  "heavy_0_001_03_tree_lined_night_road_003_hri_citystreet_100mm_frame0010.jpg": {
+    "latency_seconds": 8.677542973309755,
+    "peak_cuda_memory_mib": 8583.47509765625,
+    "seed": 42,
+    "steps": 50
+  },
+  "light_0_002_01_warm_yellow_street_001_hri_citystreet_10mm_frame0010.jpg": {
+    "latency_seconds": 8.670950807631016,
+    "peak_cuda_memory_mib": 8583.47509765625,
+    "seed": 42,
+    "steps": 50
+  },
+  "medium_0_002_01_warm_yellow_street_002_hri_citystreet_50mm_frame0010.jpg": {
+    "latency_seconds": 8.650688495486975,
+    "peak_cuda_memory_mib": 8583.47509765625,
+    "seed": 42,
+    "steps": 50
+  },
+  "heavy_0_002_01_warm_yellow_street_003_hri_citystreet_100mm_frame0010.jpg": {
+    "latency_seconds": 8.698329776525497,
+    "peak_cuda_memory_mib": 8583.47509765625,
+    "seed": 42,
+    "steps": 50
+  },
+  "light_0_003_02_modern_city_road_001_hri_citystreet_10mm_frame0010.jpg": {
+    "latency_seconds": 8.72387047111988,
+    "peak_cuda_memory_mib": 8583.47509765625,
+    "seed": 42,
+    "steps": 50
+  },
+  "medium_0_003_02_modern_city_road_002_hri_citystreet_50mm_frame0010.jpg": {
+    "latency_seconds": 8.74108261615038,
+    "peak_cuda_memory_mib": 8583.47509765625,
+    "seed": 42,
+    "steps": 50
+  },
+  "heavy_0_003_02_modern_city_road_003_hri_citystreet_100mm_frame0010.jpg": {
+    "latency_seconds": 8.746497672051191,
+    "peak_cuda_memory_mib": 8583.47509765625,
+    "seed": 42,
+    "steps": 50
+  }
+}

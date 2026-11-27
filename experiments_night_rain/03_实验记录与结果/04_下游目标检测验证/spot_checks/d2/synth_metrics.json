@@ -1,0 +1,28 @@
+{
+  "config": {
+    "bdd_dir": "/root/autodl-tmp/hrig_exp/bdd_detect/bdd_night_640x360",
+    "hrig_repo": "/root/autodl-tmp/hrig_exp/HRIG",
+    "hrig_ckpt": "/root/autodl-tmp/hrig_exp/HRIG/HRIGNet/logs/2023-10-21T21-50-57_blender-hrig-rainlayer+masked-gdm512-hw512-hybrid-unet128-em3/checkpoints/epoch=000098.ckpt",
+    "gdm_ckpt": "/root/autodl-tmp/hrig_exp/HRIG/HRIGNet/logs/2023-10-19T19-31-52_blender-gdm-rainlayer-hw512-f4-em3/checkpoints/epoch=000099.ckpt",
+    "vq_ckpt": "/root/autodl-tmp/hrig_exp/HRIG/HRIGNet/models/first_stage_models/vq-f4/model.ckpt",
+    "stage1_ckpt": null,
+    "stage2_ckpt": null,
+    "rain_pool_dir": null,
+    "rain_manifest": "/root/autodl-tmp/hrig_exp/data/HRI_subset/trainset_night.json",
+    "rain_root": "/root/autodl-tmp/hrig_exp/data/HRI_subset",
+    "arm": "D2",
+    "hrig_config": "logs/2023-10-21T21-50-57_blender-hrig-rainlayer+masked-gdm512-hw512-hybrid-unet128-em3/configs/2023-10-21T21-50-57-project.yaml",
+    "seed": 42,
+    "precision": 16,
+    "batch_size": 4,
+    "ddim_steps": 20,
+    "ddim_eta": 1.0
+  },
+  "status": "complete",
+  "count": 400,
+  "generated_count": 400,
+  "cached_count": 0,
+  "total_seconds": 2382.38189387694,
+  "mean_seconds_per_generated_image": 5.95595473469235,
+  "peak_cuda_memory_mib": 15995.09228515625
+}

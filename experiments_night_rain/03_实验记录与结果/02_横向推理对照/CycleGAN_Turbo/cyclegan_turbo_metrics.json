@@ -1,0 +1,68 @@
+{
+  "pretrained_name": "clear_to_rainy",
+  "sd_turbo_path": "/root/autodl-tmp/hrig_exp/cyclegan_turbo/sd-turbo",
+  "prompt": "driving in heavy rain",
+  "resize": 512,
+  "images": [
+    {
+      "image": "/root/autodl-tmp/hrig_exp/cyclegan_turbo/eval_prep/inputs/01_warm_yellow_street.png",
+      "output": "raw/01_warm_yellow_street.png",
+      "seconds": 0.8617861457169056,
+      "peak_cuda_memory_mib": 7146.6826171875,
+      "dark_luma_drift_mae": 0.18637676537036896,
+      "dark_luma_drift_median": 0.1870306134223938,
+      "lamp_luma_mae": 0.09749050438404083,
+      "lamp_chroma_mae": 0.05519235506653786
+    },
+    {
+      "image": "/root/autodl-tmp/hrig_exp/cyclegan_turbo/eval_prep/inputs/02_modern_city_road.png",
+      "output": "raw/02_modern_city_road.png",
+      "seconds": 0.3057926259934902,
+      "peak_cuda_memory_mib": 7150.7802734375,
+      "dark_luma_drift_mae": 0.2948578894138336,
+      "dark_luma_drift_median": 0.311806321144104,
+      "lamp_luma_mae": 0.08042283356189728,
+      "lamp_chroma_mae": 0.043401967734098434
+    },
+    {
+      "image": "/root/autodl-tmp/hrig_exp/cyclegan_turbo/eval_prep/inputs/03_tree_lined_night_road.png",
+      "output": "raw/03_tree_lined_night_road.png",
+      "seconds": 0.3091198652982712,
+      "peak_cuda_memory_mib": 7149.6826171875,
+      "dark_luma_drift_mae": 0.14251494407653809,
+      "dark_luma_drift_median": 0.1372031420469284,
+      "lamp_luma_mae": 0.11103272438049316,
+      "lamp_chroma_mae": 0.0626658946275711
+    },
+    {
+      "image": "/root/autodl-tmp/hrig_exp/cyclegan_turbo/eval_prep/inputs/hri_citystreet_50mm.png",
+      "output": "raw/hri_citystreet_50mm.png",
+      "seconds": 0.3104797936975956,
+      "peak_cuda_memory_mib": 7150.7802734375,
+      "dark_luma_drift_mae": 0.13222599029541016,
+      "dark_luma_drift_median": 0.12767216563224792,
+      "lamp_luma_mae": 0.05459386110305786,
+      "lamp_chroma_mae": 0.04272014647722244
+    },
+    {
+      "image": "/root/autodl-tmp/hrig_exp/cyclegan_turbo/eval_prep/inputs/hri_japanesestreet_50mm.png",
+      "output": "raw/hri_japanesestreet_50mm.png",
+      "seconds": 0.3115830235183239,
+      "peak_cuda_memory_mib": 7149.6826171875,
+      "dark_luma_drift_mae": 0.1417839527130127,
+      "dark_luma_drift_median": 0.1512376368045807,
+      "lamp_luma_mae": 0.045835938304662704,
+      "lamp_chroma_mae": 0.030308498069643974
+    },
+    {
+      "image": "/root/autodl-tmp/hrig_exp/cyclegan_turbo/eval_prep/inputs/hri_lane_50mm.png",
+      "output": "raw/hri_lane_50mm.png",
+      "seconds": 0.3099970556795597,
+      "peak_cuda_memory_mib": 7150.7802734375,
+      "dark_luma_drift_mae": 0.10037627071142197,
+      "dark_luma_drift_median": 0.10274744778871536,
+      "lamp_luma_mae": 0.08637461811304092,
+      "lamp_chroma_mae": 0.032386600971221924
+    }
+  ]
+}

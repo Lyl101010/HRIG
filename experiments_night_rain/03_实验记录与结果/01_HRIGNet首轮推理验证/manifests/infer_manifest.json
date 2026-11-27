@@ -1,0 +1,65 @@
+[
+  {
+    "wind": "0",
+    "intensity": "light",
+    "background": "backgrounds/001_03_tree_lined_night_road.png",
+    "rain_mask": "rain_streaks_512/001_hri_citystreet_10mm_frame0010.png",
+    "rainy_image": "rain_streaks_512/001_hri_citystreet_10mm_frame0010.png"
+  },
+  {
+    "wind": "0",
+    "intensity": "medium",
+    "background": "backgrounds/001_03_tree_lined_night_road.png",
+    "rain_mask": "rain_streaks_512/002_hri_citystreet_50mm_frame0010.png",
+    "rainy_image": "rain_streaks_512/002_hri_citystreet_50mm_frame0010.png"
+  },
+  {
+    "wind": "0",
+    "intensity": "heavy",
+    "background": "backgrounds/001_03_tree_lined_night_road.png",
+    "rain_mask": "rain_streaks_512/003_hri_citystreet_100mm_frame0010.png",
+    "rainy_image": "rain_streaks_512/003_hri_citystreet_100mm_frame0010.png"
+  },
+  {
+    "wind": "0",
+    "intensity": "light",
+    "background": "backgrounds/002_01_warm_yellow_street.png",
+    "rain_mask": "rain_streaks_512/001_hri_citystreet_10mm_frame0010.png",
+    "rainy_image": "rain_streaks_512/001_hri_citystreet_10mm_frame0010.png"
+  },
+  {
+    "wind": "0",
+    "intensity": "medium",
+    "background": "backgrounds/002_01_warm_yellow_street.png",
+    "rain_mask": "rain_streaks_512/002_hri_citystreet_50mm_frame0010.png",
+    "rainy_image": "rain_streaks_512/002_hri_citystreet_50mm_frame0010.png"
+  },
+  {
+    "wind": "0",
+    "intensity": "heavy",
+    "background": "backgrounds/002_01_warm_yellow_street.png",
+    "rain_mask": "rain_streaks_512/003_hri_citystreet_100mm_frame0010.png",
+    "rainy_image": "rain_streaks_512/003_hri_citystreet_100mm_frame0010.png"
+  },
+  {
+    "wind": "0",
+    "intensity": "light",
+    "background": "backgrounds/003_02_modern_city_road.png",
+    "rain_mask": "rain_streaks_512/001_hri_citystreet_10mm_frame0010.png",
+    "rainy_image": "rain_streaks_512/001_hri_citystreet_10mm_frame0010.png"
+  },
+  {
+    "wind": "0",
+    "intensity": "medium",
+    "background": "backgrounds/003_02_modern_city_road.png",
+    "rain_mask": "rain_streaks_512/002_hri_citystreet_50mm_frame0010.png",
+    "rainy_image": "rain_streaks_512/002_hri_citystreet_50mm_frame0010.png"
+  },
+  {
+    "wind": "0",
+    "intensity": "heavy",
+    "background": "backgrounds/003_02_modern_city_road.png",
+    "rain_mask": "rain_streaks_512/003_hri_citystreet_100mm_frame0010.png",
+    "rainy_image": "rain_streaks_512/003_hri_citystreet_100mm_frame0010.png"
+  }
+]

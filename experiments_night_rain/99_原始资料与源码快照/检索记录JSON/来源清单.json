@@ -1,0 +1,102 @@
+[
+  {
+    "file": "hrig_publication.json",
+    "url": "https://api.crossref.org/works/10.1145/3820051",
+    "status": 200
+  },
+  {
+    "file": "hrig_data_tree.json",
+    "url": "https://huggingface.co/api/datasets/Ian824/High-Resolution-Rainy-Image/tree/main",
+    "status": 200
+  },
+  {
+    "file": "hrig_releases.json",
+    "url": "https://api.github.com/repos/kb824999404/HRIG/releases",
+    "status": 200
+  },
+  {
+    "file": "hrig_train.txt",
+    "url": "https://raw.githubusercontent.com/kb824999404/HRIG/main/HRIGNet/train.sh",
+    "status": 200
+  },
+  {
+    "file": "hrig_config.txt",
+    "url": "https://raw.githubusercontent.com/kb824999404/HRIG/main/HRIGNet/configs/hrig_blender/blender-hrig-rainlayer+masked-gdm512-hw512-hybrid-unet128-em3.yaml",
+    "status": 200
+  },
+  {
+    "file": "hrig_gdm_config.txt",
+    "url": "https://raw.githubusercontent.com/kb824999404/HRIG/main/HRIGNet/configs/hrig_blender/blender-gdm-rainlayer-hw512-f4-em3.yaml",
+    "status": 200
+  },
+  {
+    "file": "hrig_environment.txt",
+    "url": "https://raw.githubusercontent.com/kb824999404/HRIG/main/HRIGNet/environment.yaml",
+    "status": 200
+  },
+  {
+    "file": "hrig_predict_real.txt",
+    "url": "https://raw.githubusercontent.com/kb824999404/HRIG/main/HRIGNet/predict_real.py",
+    "status": 200
+  },
+  {
+    "file": "hrig_loader.txt",
+    "url": "https://raw.githubusercontent.com/kb824999404/HRIG/main/HRIGNet/hrig_blender/data/rainReal.py",
+    "status": 200
+  },
+  {
+    "file": "hrig_weights_script.txt",
+    "url": "https://raw.githubusercontent.com/kb824999404/HRIG/main/HRIGNet/scripts/download_first_stages.sh",
+    "status": 200
+  },
+  {
+    "file": "turbo_train.txt",
+    "url": "https://raw.githubusercontent.com/GaParmar/img2img-turbo/main/src/train_cyclegan_turbo.py",
+    "status": 200
+  },
+  {
+    "file": "turbo_model.txt",
+    "url": "https://raw.githubusercontent.com/GaParmar/img2img-turbo/main/src/cyclegan_turbo.py",
+    "status": 200
+  },
+  {
+    "file": "turbo_requirements.txt",
+    "url": "https://raw.githubusercontent.com/GaParmar/img2img-turbo/main/requirements.txt",
+    "status": 200
+  },
+  {
+    "file": "tpsence_model.txt",
+    "url": "https://raw.githubusercontent.com/ShenZheng2000/TPSeNCE/master/models/cut_model.py",
+    "status": 200
+  },
+  {
+    "file": "cyclone_tree.json",
+    "url": "https://api.github.com/repos/ntaquan0125/weather-cyclone/git/trees/HEAD?recursive=1",
+    "status": 200
+  },
+  {
+    "file": "cyclevar_readme.txt",
+    "url": "https://raw.githubusercontent.com/IamCreateAI/CycleVAR/main/README.md",
+    "status": 200
+  },
+  {
+    "file": "opcd_readme.txt",
+    "url": "https://raw.githubusercontent.com/qinhongda8/OPCD/main/README.md",
+    "status": 200
+  },
+  {
+    "file": "turbo_commit.json",
+    "url": "https://api.github.com/repos/GaParmar/img2img-turbo/commits/HEAD",
+    "status": 200
+  },
+  {
+    "file": "hrig_commit.json",
+    "url": "https://api.github.com/repos/kb824999404/HRIG/commits/HEAD",
+    "status": 200
+  },
+  {
+    "file": "tpsence_commit.json",
+    "url": "https://api.github.com/repos/ShenZheng2000/TPSeNCE/commits/HEAD",
+    "status": 200
+  }
+]

@@ -1,0 +1,1424 @@
+{
+  "label": "D3_res_Residual",
+  "seed": 42,
+  "count": 200,
+  "available_count": 400,
+  "sheets": [
+    "contact_sheet_01.png",
+    "contact_sheet_02.png",
+    "contact_sheet_03.png",
+    "contact_sheet_04.png",
+    "contact_sheet_05.png",
+    "contact_sheet_06.png",
+    "contact_sheet_07.png",
+    "contact_sheet_08.png"
+  ],
+  "mean": {
+    "dark_region_drift_mae": 0.007882283034268767,
+    "bright_lamp_drift_mae": 0.0576407374558039,
+    "bbox_sharpness_ratio": 0.9141669006276214,
+    "bbox_contrast_ratio": 0.9192226911587188
+  },
+  "images": [
+    {
+      "filename": "c6e6f87c-814bdcee.jpg",
+      "dark_region_drift_mae": 0.0010793213732540607,
+      "bright_lamp_drift_mae": 0.00827234610915184,
+      "bbox_sharpness_ratio": 0.9827799818203834,
+      "bbox_contrast_ratio": 0.967029011551328
+    },
+    {
+      "filename": "b4e86b41-b15ff7cb.jpg",
+      "dark_region_drift_mae": 0.003773773554712534,
+      "bright_lamp_drift_mae": 0.007160818204283714,
+      "bbox_sharpness_ratio": 0.9944039359018247,
+      "bbox_contrast_ratio": 1.004030677518333
+    },
+    {
+      "filename": "b2505382-272e7823.jpg",
+      "dark_region_drift_mae": 0.011928070336580276,
+      "bright_lamp_drift_mae": 0.09969258308410645,
+      "bbox_sharpness_ratio": 0.8308040537136452,
+      "bbox_contrast_ratio": 0.9055743186329804
+    },
+    {
+      "filename": "c8c9db85-9d8a90c1.jpg",
+      "dark_region_drift_mae": 0.008898180909454823,
+      "bright_lamp_drift_mae": 0.04529048502445221,
+      "bbox_sharpness_ratio": 0.9006482712512083,
+      "bbox_contrast_ratio": 0.946586749077865
+    },
+    {
+      "filename": "bbbf73f0-bd9c9571.jpg",
+      "dark_region_drift_mae": 0.020855287089943886,
+      "bright_lamp_drift_mae": 0.1578310877084732,
+      "bbox_sharpness_ratio": 0.7164198973073066,
+      "bbox_contrast_ratio": 0.7228620910529376
+    },
+    {
+      "filename": "baef72b1-f2680c40.jpg",
+      "dark_region_drift_mae": 0.0014190858928486705,
+      "bright_lamp_drift_mae": 0.0029973110649734735,
+      "bbox_sharpness_ratio": 0.9736206178459923,
+      "bbox_contrast_ratio": 0.9811668565874546
+    },
+    {
+      "filename": "b9d11a21-9cff3219.jpg",
+      "dark_region_drift_mae": 0.0001278350973734632,
+      "bright_lamp_drift_mae": 0.0017539579421281815,
+      "bbox_sharpness_ratio": 0.9995397452220313,
+      "bbox_contrast_ratio": 0.9998037910345808
+    },
+    {
+      "filename": "b5d63e8d-be6df898.jpg",
+      "dark_region_drift_mae": 0.005805410444736481,
+      "bright_lamp_drift_mae": 0.04526704549789429,
+      "bbox_sharpness_ratio": 0.9271414162618222,
+      "bbox_contrast_ratio": 0.9619907434123889
+    },
+    {
+      "filename": "c8c97803-c1e8543d.jpg",
+      "dark_region_drift_mae": 0.013009957037866116,
+      "bright_lamp_drift_mae": 0.09071685373783112,
+      "bbox_sharpness_ratio": 0.857486831969462,
+      "bbox_contrast_ratio": 0.8946500295496158
+    },
+    {
+      "filename": "b48a6dea-df402aaa.jpg",
+      "dark_region_drift_mae": 0.0008832215098664165,
+      "bright_lamp_drift_mae": 0.006636226084083319,
+      "bbox_sharpness_ratio": 0.9746712736806188,
+      "bbox_contrast_ratio": 0.9813558863073392
+    },
+    {
+      "filename": "c77ce550-150463e5.jpg",
+      "dark_region_drift_mae": 0.0019016768783330917,
+      "bright_lamp_drift_mae": 0.013294079340994358,
+      "bbox_sharpness_ratio": 1.003546226334192,
+      "bbox_contrast_ratio": 0.998738456172625
+    },
+    {
+      "filename": "ca08d93c-c406e9aa.jpg",
+      "dark_region_drift_mae": 0.0001034806264215149,
+      "bright_lamp_drift_mae": 0.0022178073413670063,
+      "bbox_sharpness_ratio": 0.9998703759373296,
+      "bbox_contrast_ratio": 0.9994703516201808
+    },
+    {
+      "filename": "c433e2aa-5ddac4bd.jpg",
+      "dark_region_drift_mae": 0.02119416743516922,
+      "bright_lamp_drift_mae": 0.29077160358428955,
+      "bbox_sharpness_ratio": 0.5039324734363326,
+      "bbox_contrast_ratio": 0.5695502451648531
+    },
+    {
+      "filename": "b4253988-26b49c14.jpg",
+      "dark_region_drift_mae": 0.00012440331920515746,
+      "bright_lamp_drift_mae": 0.0038031949661672115,
+      "bbox_sharpness_ratio": 0.9933203777668874,
+      "bbox_contrast_ratio": 0.9937058052888111
+    },
+    {
+      "filename": "c5792511-7e5cec42.jpg",
+      "dark_region_drift_mae": 0.014138895086944103,
+      "bright_lamp_drift_mae": 0.0763792023062706,
+      "bbox_sharpness_ratio": 0.8627359156526525,
+      "bbox_contrast_ratio": 0.87423989276745
+    },
+    {
+      "filename": "c0905216-425f59d3.jpg",
+      "dark_region_drift_mae": 0.001220229547470808,
+      "bright_lamp_drift_mae": 0.006108104716986418,
+      "bbox_sharpness_ratio": 0.9871662502522787,
+      "bbox_contrast_ratio": 0.9964704959829148
+    },
+    {
+      "filename": "b257f482-cf55d35c.jpg",
+      "dark_region_drift_mae": 0.0190708227455616,
+      "bright_lamp_drift_mae": 0.10240994393825531,
+      "bbox_sharpness_ratio": 0.7735527378480049,
+      "bbox_contrast_ratio": 0.7705229482842966
+    },
+    {
+      "filename": "b2505382-de5238f0.jpg",
+      "dark_region_drift_mae": 0.001589495805092156,
+      "bright_lamp_drift_mae": 0.010418643243610859,
+      "bbox_sharpness_ratio": 1.0044947926426326,
+      "bbox_contrast_ratio": 1.0013000972504391
+    },
+    {
+      "filename": "b46009c2-72be5f8b.jpg",
+      "dark_region_drift_mae": 0.016757367178797722,
+      "bright_lamp_drift_mae": 0.27751806378364563,
+      "bbox_sharpness_ratio": 0.7004590889557727,
+      "bbox_contrast_ratio": 0.7458877431633236
+    },
+    {
+      "filename": "b92c0cf0-2f0621ad.jpg",
+      "dark_region_drift_mae": 0.0019290896598249674,
+      "bright_lamp_drift_mae": 0.010932381264865398,
+      "bbox_sharpness_ratio": 0.969253956380121,
+      "bbox_contrast_ratio": 0.9585160432807949
+    },
+    {
+      "filename": "ba8df917-d4cd5e36.jpg",
+      "dark_region_drift_mae": 0.016615450382232666,
+      "bright_lamp_drift_mae": 0.03777207061648369,
+      "bbox_sharpness_ratio": 1.0057209700185357,
+      "bbox_contrast_ratio": 0.9332777833338177
+    },
+    {
+      "filename": "c31aa969-dd64b3b7.jpg",
+      "dark_region_drift_mae": 0.0011122538708150387,
+      "bright_lamp_drift_mae": 0.012551184743642807,
+      "bbox_sharpness_ratio": 0.9893653260220772,
+      "bbox_contrast_ratio": 0.9914393417732322
+    },
+    {
+      "filename": "c5c48d80-4204c6c7.jpg",
+      "dark_region_drift_mae": 0.0019359703874215484,
+      "bright_lamp_drift_mae": 0.002621450461447239,
+      "bbox_sharpness_ratio": 0.9978175200042746,
+      "bbox_contrast_ratio": 0.9949597427921554
+    },
+    {
+      "filename": "b2505382-2905b23c.jpg",
+      "dark_region_drift_mae": 0.00012280128430575132,
+      "bright_lamp_drift_mae": 0.003835358191281557,
+      "bbox_sharpness_ratio": 1.009804771718866,
+      "bbox_contrast_ratio": 1.007230023959699
+    },
+    {
+      "filename": "c48db695-5c28a6a5.jpg",
+      "dark_region_drift_mae": 0.013748087920248508,
+      "bright_lamp_drift_mae": 0.02297581359744072,
+      "bbox_sharpness_ratio": 0.8764938766684577,
+      "bbox_contrast_ratio": 0.9580449423248318
+    },
+    {
+      "filename": "b842809b-9b11bab7.jpg",
+      "dark_region_drift_mae": 0.024378100410103798,
+      "bright_lamp_drift_mae": 0.059734467417001724,
+      "bbox_sharpness_ratio": 1.5041765058448542,
+      "bbox_contrast_ratio": 0.9773699048493517
+    },
+    {
+      "filename": "c8a5ddd2-3dae7adb.jpg",
+      "dark_region_drift_mae": 0.0006417772965505719,
+      "bright_lamp_drift_mae": 0.001729195355437696,
+      "bbox_sharpness_ratio": 0.9844951378102726,
+      "bbox_contrast_ratio": 0.9904184881135808
+    },
+    {
+      "filename": "c6fea8ac-67e16511.jpg",
+      "dark_region_drift_mae": 0.0032371487468481064,
+      "bright_lamp_drift_mae": 0.011048496700823307,
+      "bbox_sharpness_ratio": 0.9863076808606966,
+      "bbox_contrast_ratio": 0.9915953903820559
+    },
+    {
+      "filename": "c82cf5fc-e45643c4.jpg",
+      "dark_region_drift_mae": 0.012636889703571796,
+      "bright_lamp_drift_mae": 0.277457594871521,
+      "bbox_sharpness_ratio": 0.6226136347734872,
+      "bbox_contrast_ratio": 0.6487682200227073
+    },
+    {
+      "filename": "c92aeef7-c8f9fb98.jpg",
+      "dark_region_drift_mae": 0.0005288054817356169,
+      "bright_lamp_drift_mae": 0.0020483112893998623,
+      "bbox_sharpness_ratio": 0.9959177081891094,
+      "bbox_contrast_ratio": 0.9972961334961635
+    },
+    {
+      "filename": "c0773447-c1d1508b.jpg",
+      "dark_region_drift_mae": 0.02119547687470913,
+      "bright_lamp_drift_mae": 0.06672519445419312,
+      "bbox_sharpness_ratio": 0.7493621414314711,
+      "bbox_contrast_ratio": 0.7983977718076921
+    },
+    {
+      "filename": "b92e5a9f-28900b6b.jpg",
+      "dark_region_drift_mae": 0.00329511403106153,
+      "bright_lamp_drift_mae": 0.03155689686536789,
+      "bbox_sharpness_ratio": 0.9613082560683813,
+      "bbox_contrast_ratio": 0.972077378578488
+    },
+    {
+      "filename": "c11fb0c4-16ba72ea.jpg",
+      "dark_region_drift_mae": 0.010866359807550907,
+      "bright_lamp_drift_mae": 0.1170286312699318,
+      "bbox_sharpness_ratio": 0.8124426528052359,
+      "bbox_contrast_ratio": 0.7780634946281197
+    },
+    {
+      "filename": "c57906c2-9696bf52.jpg",
+      "dark_region_drift_mae": 0.012990489602088928,
+      "bright_lamp_drift_mae": 0.2813226282596588,
+      "bbox_sharpness_ratio": 0.42200786646551197,
+      "bbox_contrast_ratio": 0.43663710527634186
+    },
+    {
+      "filename": "bc0e1045-7a8d0c04.jpg",
+      "dark_region_drift_mae": 0.005537876393646002,
+      "bright_lamp_drift_mae": 0.022676978260278702,
+      "bbox_sharpness_ratio": 0.9405992018208835,
+      "bbox_contrast_ratio": 0.9589442990339833
+    },
+    {
+      "filename": "b206a78b-99f405ab.jpg",
+      "dark_region_drift_mae": 0.004274320788681507,
+      "bright_lamp_drift_mae": 0.02390270307660103,
+      "bbox_sharpness_ratio": 1.0002564683001438,
+      "bbox_contrast_ratio": 0.9866058301007684
+    },
+    {
+      "filename": "b6de6d24-bfcf2de4.jpg",
+      "dark_region_drift_mae": 0.00013908355322200805,
+      "bright_lamp_drift_mae": 0.0016762188170105219,
+      "bbox_sharpness_ratio": 0.9930843413822311,
+      "bbox_contrast_ratio": 0.9907143493462528
+    },
+    {
+      "filename": "c82b8f6c-bb5a30c7.jpg",
+      "dark_region_drift_mae": 0.01365002989768982,
+      "bright_lamp_drift_mae": 0.06489112973213196,
+      "bbox_sharpness_ratio": 0.8540374663092553,
+      "bbox_contrast_ratio": 0.8416122106821625
+    },
+    {
+      "filename": "c91e8a26-3025d41e.jpg",
+      "dark_region_drift_mae": 0.0019546763505786657,
+      "bright_lamp_drift_mae": 0.04912267252802849,
+      "bbox_sharpness_ratio": 0.921133784039157,
+      "bbox_contrast_ratio": 0.9292223727627069
+    },
+    {
+      "filename": "be463595-760f4698.jpg",
+      "dark_region_drift_mae": 0.0026047274004667997,
+      "bright_lamp_drift_mae": 0.014894108287990093,
+      "bbox_sharpness_ratio": 0.9907999141762749,
+      "bbox_contrast_ratio": 0.9905123746893094
+    },
+    {
+      "filename": "c86ef161-6b77193e.jpg",
+      "dark_region_drift_mae": 0.01828155294060707,
+      "bright_lamp_drift_mae": 0.05909184366464615,
+      "bbox_sharpness_ratio": 0.8152758788673212,
+      "bbox_contrast_ratio": 0.8678527745107698
+    },
+    {
+      "filename": "b69b7d13-a9c704af.jpg",
+      "dark_region_drift_mae": 0.025614041835069656,
+      "bright_lamp_drift_mae": 0.14249007403850555,
+      "bbox_sharpness_ratio": 0.8036555511123122,
+      "bbox_contrast_ratio": 0.6028911833779126
+    },
+    {
+      "filename": "b8fcdf93-4aac8105.jpg",
+      "dark_region_drift_mae": 0.0020634643733501434,
+      "bright_lamp_drift_mae": 0.03832029178738594,
+      "bbox_sharpness_ratio": 0.9675444531207996,
+      "bbox_contrast_ratio": 0.9777282201041426
+    },
+    {
+      "filename": "be463595-1fa1df9c.jpg",
+      "dark_region_drift_mae": 0.033229194581508636,
+      "bright_lamp_drift_mae": 0.32013463973999023,
+      "bbox_sharpness_ratio": 0.5154084324014901,
+      "bbox_contrast_ratio": 0.5701044422881899
+    },
+    {
+      "filename": "c97d6560-103e2fc4.jpg",
+      "dark_region_drift_mae": 0.0019066246459260583,
+      "bright_lamp_drift_mae": 0.015760105103254318,
+      "bbox_sharpness_ratio": 0.970659320674446,
+      "bbox_contrast_ratio": 0.9848367559420479
+    },
+    {
+      "filename": "c8f48328-67aa756a.jpg",
+      "dark_region_drift_mae": 9.478817810304463e-05,
+      "bright_lamp_drift_mae": 0.004634960554540157,
+      "bbox_sharpness_ratio": 0.9988187398527786,
+      "bbox_contrast_ratio": 0.9994208278402703
+    },
+    {
+      "filename": "bf253792-58f60cfd.jpg",
+      "dark_region_drift_mae": 0.006632825825363398,
+      "bright_lamp_drift_mae": 0.026912709698081017,
+      "bbox_sharpness_ratio": 0.9221855376669073,
+      "bbox_contrast_ratio": 0.9463238646929681
+    },
+    {
+      "filename": "b46009c2-f64f79ff.jpg",
+      "dark_region_drift_mae": 0.008877988904714584,
+      "bright_lamp_drift_mae": 0.01595458760857582,
+      "bbox_sharpness_ratio": 0.8392995703420855,
+      "bbox_contrast_ratio": 0.9058841113680789
+    },
+    {
+      "filename": "beff1d1c-61ba43ef.jpg",
+      "dark_region_drift_mae": 0.010960901156067848,
+      "bright_lamp_drift_mae": 0.04862259328365326,
+      "bbox_sharpness_ratio": 0.8312407863465872,
+      "bbox_contrast_ratio": 0.8849328478679883
+    },
+    {
+      "filename": "be5ca360-3585455f.jpg",
+      "dark_region_drift_mae": 0.012293335981667042,
+      "bright_lamp_drift_mae": 0.03338729962706566,
+      "bbox_sharpness_ratio": 1.1819776172721164,
+      "bbox_contrast_ratio": 1.0970165227037432
+    },
+    {
+      "filename": "c5c48d80-d0a65d93.jpg",
+      "dark_region_drift_mae": 0.006093915086239576,
+      "bright_lamp_drift_mae": 0.09091426432132721,
+      "bbox_sharpness_ratio": 0.8535961453513244,
+      "bbox_contrast_ratio": 0.8840305259786349
+    },
+    {
+      "filename": "bb8debd8-5eb5bcfa.jpg",
+      "dark_region_drift_mae": 0.0038157328963279724,
+      "bright_lamp_drift_mae": 0.013785907998681068,
+      "bbox_sharpness_ratio": 0.9183205070078759,
+      "bbox_contrast_ratio": 0.9534773825968615
+    },
+    {
+      "filename": "b2a1e172-a969db88.jpg",
+      "dark_region_drift_mae": 0.0030774835031479597,
+      "bright_lamp_drift_mae": 0.0070931934751570225,
+      "bbox_sharpness_ratio": 0.9798204888202179,
+      "bbox_contrast_ratio": 0.9749596400193299
+    },
+    {
+      "filename": "c1404de9-ca7c53e4.jpg",
+      "dark_region_drift_mae": 0.001419447478838265,
+      "bright_lamp_drift_mae": 0.019612396135926247,
+      "bbox_sharpness_ratio": 0.971788565620274,
+      "bbox_contrast_ratio": 0.9743125019507469
+    },
+    {
+      "filename": "c4016527-4a26d292.jpg",
+      "dark_region_drift_mae": 0.0007434234139509499,
+      "bright_lamp_drift_mae": 0.0037261326797306538,
+      "bbox_sharpness_ratio": 0.9898774685011629,
+      "bbox_contrast_ratio": 0.9858212613355637
+    },
+    {
+      "filename": "b5780de7-94313c5f.jpg",
+      "dark_region_drift_mae": 0.0011346061946824193,
+      "bright_lamp_drift_mae": 0.005273394286632538,
+      "bbox_sharpness_ratio": 0.9809528441509413,
+      "bbox_contrast_ratio": 0.9831064794754375
+    },
+    {
+      "filename": "bf213ac1-760849cf.jpg",
+      "dark_region_drift_mae": 0.0013512774603441358,
+      "bright_lamp_drift_mae": 0.009887549094855785,
+      "bbox_sharpness_ratio": 0.998715383001064,
+      "bbox_contrast_ratio": 0.9982094849373165
+    },
+    {
+      "filename": "b3eede0e-f4585509.jpg",
+      "dark_region_drift_mae": 0.0025521626230329275,
+      "bright_lamp_drift_mae": 0.034183334559202194,
+      "bbox_sharpness_ratio": 0.9643892074288081,
+      "bbox_contrast_ratio": 0.9643805991984227
+    },
+    {
+      "filename": "c43daa45-612283ce.jpg",
+      "dark_region_drift_mae": 0.0038214896339923143,
+      "bright_lamp_drift_mae": 0.014769487082958221,
+      "bbox_sharpness_ratio": 0.9051779819481666,
+      "bbox_contrast_ratio": 0.9443586990559821
+    },
+    {
+      "filename": "bcbbfd82-add80c05.jpg",
+      "dark_region_drift_mae": 0.009524269960820675,
+      "bright_lamp_drift_mae": 0.03027069941163063,
+      "bbox_sharpness_ratio": 0.8971773250989011,
+      "bbox_contrast_ratio": 0.9085525762047244
+    },
+    {
+      "filename": "c6c75718-c93cfdd7.jpg",
+      "dark_region_drift_mae": 0.006389273796230555,
+      "bright_lamp_drift_mae": 0.029134446755051613,
+      "bbox_sharpness_ratio": 0.9639431686246142,
+      "bbox_contrast_ratio": 0.9770488826992476
+    },
+    {
+      "filename": "c65eb5d6-e90e41da.jpg",
+      "dark_region_drift_mae": 0.012869532220065594,
+      "bright_lamp_drift_mae": 0.134428471326828,
+      "bbox_sharpness_ratio": 0.8268218845334302,
+      "bbox_contrast_ratio": 0.958438252204024
+    },
+    {
+      "filename": "beff1d1c-cd927d17.jpg",
+      "dark_region_drift_mae": 0.004801301751285791,
+      "bright_lamp_drift_mae": 0.029070420190691948,
+      "bbox_sharpness_ratio": 0.9652582863371059,
+      "bbox_contrast_ratio": 0.9664405342721525
+    },
+    {
+      "filename": "c54441e6-400c221e.jpg",
+      "dark_region_drift_mae": 0.003229717491194606,
+      "bright_lamp_drift_mae": 0.01362988818436861,
+      "bbox_sharpness_ratio": 0.9926558357384394,
+      "bbox_contrast_ratio": 0.9953782473114866
+    },
+    {
+      "filename": "b83e94b9-fc9ee1c7.jpg",
+      "dark_region_drift_mae": 0.014168580062687397,
+      "bright_lamp_drift_mae": 0.28106629848480225,
+      "bbox_sharpness_ratio": 0.6471293528755047,
+      "bbox_contrast_ratio": 0.6521185849431165
+    },
+    {
+      "filename": "b3560f77-2bb7f40d.jpg",
+      "dark_region_drift_mae": 0.020209835842251778,
+      "bright_lamp_drift_mae": 0.06308377534151077,
+      "bbox_sharpness_ratio": 0.8979165086988837,
+      "bbox_contrast_ratio": 0.8737879593725273
+    },
+    {
+      "filename": "b2d502aa-64d3e228.jpg",
+      "dark_region_drift_mae": 0.02426925301551819,
+      "bright_lamp_drift_mae": 0.0287836454808712,
+      "bbox_sharpness_ratio": 0.8910012952809382,
+      "bbox_contrast_ratio": 0.9329274180966746
+    },
+    {
+      "filename": "ba3f4265-46c99d41.jpg",
+      "dark_region_drift_mae": 0.0016124981921166182,
+      "bright_lamp_drift_mae": 0.004094420466572046,
+      "bbox_sharpness_ratio": 0.9897900067079873,
+      "bbox_contrast_ratio": 0.9760820071206904
+    },
+    {
+      "filename": "bc896c2e-7b08a3ee.jpg",
+      "dark_region_drift_mae": 0.018946969881653786,
+      "bright_lamp_drift_mae": 0.08501552045345306,
+      "bbox_sharpness_ratio": 0.7430296979065134,
+      "bbox_contrast_ratio": 0.7745611328004622
+    },
+    {
+      "filename": "c7494115-a48473c0.jpg",
+      "dark_region_drift_mae": 0.002363951178267598,
+      "bright_lamp_drift_mae": 0.07387309521436691,
+      "bbox_sharpness_ratio": 0.806094989469951,
+      "bbox_contrast_ratio": 0.8205977938486709
+    },
+    {
+      "filename": "c96e6559-2b1401da.jpg",
+      "dark_region_drift_mae": 0.023193087428808212,
+      "bright_lamp_drift_mae": 0.2918349504470825,
+      "bbox_sharpness_ratio": 0.6314699431480625,
+      "bbox_contrast_ratio": 0.6449748427337642
+    },
+    {
+      "filename": "b4607812-9259ade8.jpg",
+      "dark_region_drift_mae": 0.006397560704499483,
+      "bright_lamp_drift_mae": 0.017971429973840714,
+      "bbox_sharpness_ratio": 0.9503031656515356,
+      "bbox_contrast_ratio": 0.9470190413188683
+    },
+    {
+      "filename": "c7cc0645-95e6a224.jpg",
+      "dark_region_drift_mae": 0.004209072794765234,
+      "bright_lamp_drift_mae": 0.03320359066128731,
+      "bbox_sharpness_ratio": 0.9212163882067113,
+      "bbox_contrast_ratio": 0.9393144276560994
+    },
+    {
+      "filename": "c8af3e03-a4734700.jpg",
+      "dark_region_drift_mae": 0.0008971736533567309,
+      "bright_lamp_drift_mae": 0.007565957959741354,
+      "bbox_sharpness_ratio": 0.9967925612909778,
+      "bbox_contrast_ratio": 0.9956690633179455
+    },
+    {
+      "filename": "c1384653-f155dde5.jpg",
+      "dark_region_drift_mae": 0.03240280970931053,
+      "bright_lamp_drift_mae": 0.11426229029893875,
+      "bbox_sharpness_ratio": 0.8668964710592305,
+      "bbox_contrast_ratio": 0.8546956080797293
+    },
+    {
+      "filename": "beff1d1c-f80d0deb.jpg",
+      "dark_region_drift_mae": 0.001335738692432642,
+      "bright_lamp_drift_mae": 0.0035446342080831528,
+      "bbox_sharpness_ratio": 0.9821580259504383,
+      "bbox_contrast_ratio": 0.9870087165693843
+    },
+    {
+      "filename": "b721f994-43356f34.jpg",
+      "dark_region_drift_mae": 0.005043641198426485,
+      "bright_lamp_drift_mae": 0.03876285254955292,
+      "bbox_sharpness_ratio": 0.9661706037732596,
+      "bbox_contrast_ratio": 0.9772792320692815
+    },
+    {
+      "filename": "bf05e3be-96b558db.jpg",
+      "dark_region_drift_mae": 0.00047072870074771345,
+      "bright_lamp_drift_mae": 0.0030574090778827667,
+      "bbox_sharpness_ratio": 0.9987440560752764,
+      "bbox_contrast_ratio": 0.9990784607098332
+    },
+    {
+      "filename": "befbd710-6bf61d20.jpg",
+      "dark_region_drift_mae": 0.021122941747307777,
+      "bright_lamp_drift_mae": 0.31783777475357056,
+      "bbox_sharpness_ratio": 0.8025780424589798,
+      "bbox_contrast_ratio": 0.8023577384100299
+    },
+    {
+      "filename": "b8a1bed9-da501372.jpg",
+      "dark_region_drift_mae": 0.0074390568770468235,
+      "bright_lamp_drift_mae": 0.025130923837423325,
+      "bbox_sharpness_ratio": 0.8920034657304889,
+      "bbox_contrast_ratio": 0.8978651406111106
+    },
+    {
+      "filename": "bb8debd8-700f312a.jpg",
+      "dark_region_drift_mae": 0.00013952354493085295,
+      "bright_lamp_drift_mae": 0.001394124235957861,
+      "bbox_sharpness_ratio": 0.999087492358263,
+      "bbox_contrast_ratio": 0.9986228174533839
+    },
+    {
+      "filename": "b398a52e-5d44ea66.jpg",
+      "dark_region_drift_mae": 0.0011515604564920068,
+      "bright_lamp_drift_mae": 0.027921250090003014,
+      "bbox_sharpness_ratio": 0.9808041765504651,
+      "bbox_contrast_ratio": 0.9872064546554967
+    },
+    {
+      "filename": "c617d219-c5bb6104.jpg",
+      "dark_region_drift_mae": 0.004575928207486868,
+      "bright_lamp_drift_mae": 0.027352049946784973,
+      "bbox_sharpness_ratio": 0.9624734230424208,
+      "bbox_contrast_ratio": 0.9670729062613886
+    },
+    {
+      "filename": "b75781e5-a44bc5af.jpg",
+      "dark_region_drift_mae": 0.0032769017852842808,
+      "bright_lamp_drift_mae": 0.09077230840921402,
+      "bbox_sharpness_ratio": 0.9528624477594527,
+      "bbox_contrast_ratio": 0.9196912196231144
+    },
+    {
+      "filename": "c3f3b7a2-6d6f679a.jpg",
+      "dark_region_drift_mae": 0.00011122951400466263,
+      "bright_lamp_drift_mae": 0.001653594197705388,
+      "bbox_sharpness_ratio": 0.9947742319425215,
+      "bbox_contrast_ratio": 0.9960614444862745
+    },
+    {
+      "filename": "c9fcc762-bf7c7c67.jpg",
+      "dark_region_drift_mae": 0.00012804048310499638,
+      "bright_lamp_drift_mae": 0.003627433441579342,
+      "bbox_sharpness_ratio": 1.0009910550350085,
+      "bbox_contrast_ratio": 0.998978290570199
+    },
+    {
+      "filename": "c6cde742-d52d93a3.jpg",
+      "dark_region_drift_mae": 0.032573070377111435,
+      "bright_lamp_drift_mae": 0.18209870159626007,
+      "bbox_sharpness_ratio": 0.7456235953520913,
+      "bbox_contrast_ratio": 0.825179747846291
+    },
+    {
+      "filename": "c15c29a5-5be4dad3.jpg",
+      "dark_region_drift_mae": 0.003544575534760952,
+      "bright_lamp_drift_mae": 0.009211127646267414,
+      "bbox_sharpness_ratio": 1.0305581958633374,
+      "bbox_contrast_ratio": 0.9955951517000587
+    },
+    {
+      "filename": "ca29b7bd-0820fffb.jpg",
+      "dark_region_drift_mae": 0.0061277044005692005,
+      "bright_lamp_drift_mae": 0.047282878309488297,
+      "bbox_sharpness_ratio": 0.898087216814147,
+      "bbox_contrast_ratio": 0.9188735357165025
+    },
+    {
+      "filename": "bb9f45f3-e6fb2c1f.jpg",
+      "dark_region_drift_mae": 0.0013164922129362822,
+      "bright_lamp_drift_mae": 0.0024656052701175213,
+      "bbox_sharpness_ratio": 0.9722528863354664,
+      "bbox_contrast_ratio": 0.9789933132160347
+    },
+    {
+      "filename": "c44f673a-b4b48b84.jpg",
+      "dark_region_drift_mae": 0.00032310214010067284,
+      "bright_lamp_drift_mae": 0.0032491099555045366,
+      "bbox_sharpness_ratio": 0.9967952216281922,
+      "bbox_contrast_ratio": 0.9992065352307464
+    },
+    {
+      "filename": "c8af3e03-7468b30d.jpg",
+      "dark_region_drift_mae": 0.00011690633982652798,
+      "bright_lamp_drift_mae": 0.0018921415321528912,
+      "bbox_sharpness_ratio": 0.9999941381306204,
+      "bbox_contrast_ratio": 0.9994490494665565
+    },
+    {
+      "filename": "be41362b-a1a37afb.jpg",
+      "dark_region_drift_mae": 0.006662452593445778,
+      "bright_lamp_drift_mae": 0.03867499530315399,
+      "bbox_sharpness_ratio": 0.9188349579138516,
+      "bbox_contrast_ratio": 0.9600293773884183
+    },
+    {
+      "filename": "b332df78-970364e2.jpg",
+      "dark_region_drift_mae": 0.0019273794023320079,
+      "bright_lamp_drift_mae": 0.01868945173919201,
+      "bbox_sharpness_ratio": 0.9578409345768937,
+      "bbox_contrast_ratio": 0.9468583066924081
+    },
+    {
+      "filename": "ba3f4265-77da2806.jpg",
+      "dark_region_drift_mae": 0.009704834781587124,
+      "bright_lamp_drift_mae": 0.10767460614442825,
+      "bbox_sharpness_ratio": 0.8204338442165043,
+      "bbox_contrast_ratio": 0.8687318610521266
+    },
+    {
+      "filename": "c9185b69-e0fda3f0.jpg",
+      "dark_region_drift_mae": 0.0001269702916033566,
+      "bright_lamp_drift_mae": 0.00161345477681607,
+      "bbox_sharpness_ratio": 0.9970251687951575,
+      "bbox_contrast_ratio": 0.9975067244795189
+    },
+    {
+      "filename": "bd60d984-66b1a49f.jpg",
+      "dark_region_drift_mae": 0.0006375144002959132,
+      "bright_lamp_drift_mae": 0.006016283296048641,
+      "bbox_sharpness_ratio": 0.9801383101223542,
+      "bbox_contrast_ratio": 0.9785149788533578
+    },
+    {
+      "filename": "c0591ae4-6214d10f.jpg",
+      "dark_region_drift_mae": 0.0045494455844163895,
+      "bright_lamp_drift_mae": 0.005101703107357025,
+      "bbox_sharpness_ratio": 0.9865831332416981,
+      "bbox_contrast_ratio": 0.9933384418174136
+    },
+    {
+      "filename": "bb9f3476-4fc600dc.jpg",
+      "dark_region_drift_mae": 0.00018344145792070776,
+      "bright_lamp_drift_mae": 0.002791524864733219,
+      "bbox_sharpness_ratio": 1.000910389175163,
+      "bbox_contrast_ratio": 1.0004106390752323
+    },
+    {
+      "filename": "b34b1b88-0f326921.jpg",
+      "dark_region_drift_mae": 0.0023600603453814983,
+      "bright_lamp_drift_mae": 0.011342336423695087,
+      "bbox_sharpness_ratio": 1.0058270572570913,
+      "bbox_contrast_ratio": 1.0115353454552678
+    },
+    {
+      "filename": "b8ee7220-ee251c9a.jpg",
+      "dark_region_drift_mae": 0.00013042679347563535,
+      "bright_lamp_drift_mae": 0.0013753417879343033,
+      "bbox_sharpness_ratio": 1.0007971191705167,
+      "bbox_contrast_ratio": 1.0008982713495433
+    },
+    {
+      "filename": "c4d1be5c-f868e120.jpg",
+      "dark_region_drift_mae": 0.00015226782124955207,
+      "bright_lamp_drift_mae": 0.0019346715416759253,
+      "bbox_sharpness_ratio": 1.0002098603889413,
+      "bbox_contrast_ratio": 0.9977144880342227
+    },
+    {
+      "filename": "c57a466b-876d29df.jpg",
+      "dark_region_drift_mae": 0.022867897525429726,
+      "bright_lamp_drift_mae": 0.20667330920696259,
+      "bbox_sharpness_ratio": 0.6147070118947189,
+      "bbox_contrast_ratio": 0.6092281533025586
+    },
+    {
+      "filename": "c5673b5f-6c5e63bc.jpg",
+      "dark_region_drift_mae": 0.013746332377195358,
+      "bright_lamp_drift_mae": 0.12887242436408997,
+      "bbox_sharpness_ratio": 0.9474249707841463,
+      "bbox_contrast_ratio": 0.8868321304411432
+    },
+    {
+      "filename": "c31aa969-9cd15ede.jpg",
+      "dark_region_drift_mae": 0.0005444502457976341,
+      "bright_lamp_drift_mae": 0.002851222874596715,
+      "bbox_sharpness_ratio": 0.9971622205096305,
+      "bbox_contrast_ratio": 0.9972072070231223
+    },
+    {
+      "filename": "c00dd69e-cee6e38e.jpg",
+      "dark_region_drift_mae": 0.0373665951192379,
+      "bright_lamp_drift_mae": 0.3031501770019531,
+      "bbox_sharpness_ratio": 0.5948622537337377,
+      "bbox_contrast_ratio": 0.5706933773799217
+    },
+    {
+      "filename": "c1404de9-4f70883d.jpg",
+      "dark_region_drift_mae": 0.0001490373251726851,
+      "bright_lamp_drift_mae": 0.0023361744824796915,
+      "bbox_sharpness_ratio": 0.9995418959334862,
+      "bbox_contrast_ratio": 0.999101909509468
+    },
+    {
+      "filename": "b5ece4bd-17087c46.jpg",
+      "dark_region_drift_mae": 0.011020164005458355,
+      "bright_lamp_drift_mae": 0.14342783391475677,
+      "bbox_sharpness_ratio": 0.7650442606675522,
+      "bbox_contrast_ratio": 0.8019928384081435
+    },
+    {
+      "filename": "c79e3f00-5879235c.jpg",
+      "dark_region_drift_mae": 0.0011767327087000012,
+      "bright_lamp_drift_mae": 0.015051188878715038,
+      "bbox_sharpness_ratio": 0.98834955023504,
+      "bbox_contrast_ratio": 1.0003659208061209
+    },
+    {
+      "filename": "c9a2b46c-e2f795a7.jpg",
+      "dark_region_drift_mae": 0.001336215646006167,
+      "bright_lamp_drift_mae": 0.003855697810649872,
+      "bbox_sharpness_ratio": 0.99189475352772,
+      "bbox_contrast_ratio": 1.0051730919193476
+    },
+    {
+      "filename": "bafa2401-045c70c7.jpg",
+      "dark_region_drift_mae": 0.013463704846799374,
+      "bright_lamp_drift_mae": 0.11062519997358322,
+      "bbox_sharpness_ratio": 0.8619195764107747,
+      "bbox_contrast_ratio": 0.9255669492342472
+    },
+    {
+      "filename": "c8c97803-75867166.jpg",
+      "dark_region_drift_mae": 0.005276097450405359,
+      "bright_lamp_drift_mae": 0.04576219245791435,
+      "bbox_sharpness_ratio": 0.986450863259274,
+      "bbox_contrast_ratio": 0.9862981631051173
+    },
+    {
+      "filename": "c42adf2b-718ec79e.jpg",
+      "dark_region_drift_mae": 0.0027586896903812885,
+      "bright_lamp_drift_mae": 0.025794686749577522,
+      "bbox_sharpness_ratio": 0.9478448846820617,
+      "bbox_contrast_ratio": 0.9631219789748886
+    },
+    {
+      "filename": "bb8debd8-33cabcd9.jpg",
+      "dark_region_drift_mae": 0.0015403155703097582,
+      "bright_lamp_drift_mae": 0.009566099382936954,
+      "bbox_sharpness_ratio": 0.9709376425491458,
+      "bbox_contrast_ratio": 0.9607986286134532
+    },
+    {
+      "filename": "c0bbcd5e-d9c5d41e.jpg",
+      "dark_region_drift_mae": 0.009128119796514511,
+      "bright_lamp_drift_mae": 0.0020121727138757706,
+      "bbox_sharpness_ratio": 0.995917129341128,
+      "bbox_contrast_ratio": 1.0253031762419422
+    },
+    {
+      "filename": "c0568203-456be7fe.jpg",
+      "dark_region_drift_mae": 0.01166448462754488,
+      "bright_lamp_drift_mae": 0.12195734679698944,
+      "bbox_sharpness_ratio": 0.8374504536645548,
+      "bbox_contrast_ratio": 0.8685895434851255
+    },
+    {
+      "filename": "c73bced0-43cfc465.jpg",
+      "dark_region_drift_mae": 0.00513131869956851,
+      "bright_lamp_drift_mae": 0.027930645272135735,
+      "bbox_sharpness_ratio": 0.8731280137282307,
+      "bbox_contrast_ratio": 0.9384726882318801
+    },
+    {
+      "filename": "c99927e4-a37dc628.jpg",
+      "dark_region_drift_mae": 0.0009150197147391737,
+      "bright_lamp_drift_mae": 0.003606948535889387,
+      "bbox_sharpness_ratio": 0.9980588049425894,
+      "bbox_contrast_ratio": 0.9989007742201648
+    },
+    {
+      "filename": "b5d63e8d-061c1a6f.jpg",
+      "dark_region_drift_mae": 0.013360260054469109,
+      "bright_lamp_drift_mae": 0.20910564064979553,
+      "bbox_sharpness_ratio": 0.878683536158646,
+      "bbox_contrast_ratio": 0.9365210284447139
+    },
+    {
+      "filename": "c321a98d-e3d79f4f.jpg",
+      "dark_region_drift_mae": 0.003777333302423358,
+      "bright_lamp_drift_mae": 0.0196024589240551,
+      "bbox_sharpness_ratio": 0.9747932846340109,
+      "bbox_contrast_ratio": 0.9750869095180581
+    },
+    {
+      "filename": "c31aa969-1f6cbf7f.jpg",
+      "dark_region_drift_mae": 0.008963045664131641,
+      "bright_lamp_drift_mae": 0.08778726309537888,
+      "bbox_sharpness_ratio": 0.9098434532260519,
+      "bbox_contrast_ratio": 0.8769495993687422
+    },
+    {
+      "filename": "b4599acc-dd9c9177.jpg",
+      "dark_region_drift_mae": 0.018176963552832603,
+      "bright_lamp_drift_mae": 0.0826796293258667,
+      "bbox_sharpness_ratio": 0.846961705911848,
+      "bbox_contrast_ratio": 0.920915473343659
+    },
+    {
+      "filename": "b2d502aa-ef17ffbd.jpg",
+      "dark_region_drift_mae": 0.02701606974005699,
+      "bright_lamp_drift_mae": 0.14151635766029358,
+      "bbox_sharpness_ratio": 0.9006605336384977,
+      "bbox_contrast_ratio": 0.9299087668889044
+    },
+    {
+      "filename": "b4d18d1a-fca70785.jpg",
+      "dark_region_drift_mae": 0.00018428241310175508,
+      "bright_lamp_drift_mae": 0.001971528399735689,
+      "bbox_sharpness_ratio": 0.9961397407148797,
+      "bbox_contrast_ratio": 0.996360658352931
+    },
+    {
+      "filename": "b6795a21-1fab0f9e.jpg",
+      "dark_region_drift_mae": 0.009420177899301052,
+      "bright_lamp_drift_mae": 0.03410812467336655,
+      "bbox_sharpness_ratio": 0.951916604027543,
+      "bbox_contrast_ratio": 0.9692812851808718
+    },
+    {
+      "filename": "c86ee6aa-a2ef00fe.jpg",
+      "dark_region_drift_mae": 0.01540561392903328,
+      "bright_lamp_drift_mae": 0.12116234004497528,
+      "bbox_sharpness_ratio": 0.6533465523362532,
+      "bbox_contrast_ratio": 0.6719237718617922
+    },
+    {
+      "filename": "c83718f3-2dfdf688.jpg",
+      "dark_region_drift_mae": 0.001727210939861834,
+      "bright_lamp_drift_mae": 0.005004304461181164,
+      "bbox_sharpness_ratio": 0.9908911321366574,
+      "bbox_contrast_ratio": 0.9925616126149561
+    },
+    {
+      "filename": "b3433dec-e7a93351.jpg",
+      "dark_region_drift_mae": 0.02179235965013504,
+      "bright_lamp_drift_mae": 0.1374262124300003,
+      "bbox_sharpness_ratio": 0.7232303002591809,
+      "bbox_contrast_ratio": 0.7279694016547423
+    },
+    {
+      "filename": "bf9a1430-d4650520.jpg",
+      "dark_region_drift_mae": 0.0005559196579270065,
+      "bright_lamp_drift_mae": 0.0020219869911670685,
+      "bbox_sharpness_ratio": 1.0311813306292195,
+      "bbox_contrast_ratio": 1.0065359934070905
+    },
+    {
+      "filename": "bf253792-ee5c325c.jpg",
+      "dark_region_drift_mae": 0.0026624128222465515,
+      "bright_lamp_drift_mae": 0.013945422135293484,
+      "bbox_sharpness_ratio": 0.9579255733005005,
+      "bbox_contrast_ratio": 0.9814864871231678
+    },
+    {
+      "filename": "c219f321-d15ce31b.jpg",
+      "dark_region_drift_mae": 0.01166240032762289,
+      "bright_lamp_drift_mae": 0.1396106779575348,
+      "bbox_sharpness_ratio": 1.0236922429808988,
+      "bbox_contrast_ratio": 0.9590595266779323
+    },
+    {
+      "filename": "bb300252-63610170.jpg",
+      "dark_region_drift_mae": 0.0005191510426811874,
+      "bright_lamp_drift_mae": 0.0027780209202319384,
+      "bbox_sharpness_ratio": 0.9998843775582033,
+      "bbox_contrast_ratio": 0.9992593688911793
+    },
+    {
+      "filename": "b216243d-55963da2.jpg",
+      "dark_region_drift_mae": 0.00986347533762455,
+      "bright_lamp_drift_mae": 0.056688446551561356,
+      "bbox_sharpness_ratio": 0.9429976126305799,
+      "bbox_contrast_ratio": 0.9706975446701678
+    },
+    {
+      "filename": "b510fa10-390f3d97.jpg",
+      "dark_region_drift_mae": 0.005732924677431583,
+      "bright_lamp_drift_mae": 0.03877713903784752,
+      "bbox_sharpness_ratio": 1.039271218104127,
+      "bbox_contrast_ratio": 0.9570348240114783
+    },
+    {
+      "filename": "c676514a-c538c5ba.jpg",
+      "dark_region_drift_mae": 0.0037070901598781347,
+      "bright_lamp_drift_mae": 0.031001944094896317,
+      "bbox_sharpness_ratio": 0.9608677989103862,
+      "bbox_contrast_ratio": 0.983454085067437
+    },
+    {
+      "filename": "c833fb57-b7aef18a.jpg",
+      "dark_region_drift_mae": 0.03321988880634308,
+      "bright_lamp_drift_mae": 0.3585030138492584,
+      "bbox_sharpness_ratio": 0.5469302400586458,
+      "bbox_contrast_ratio": 0.6193581613188037
+    },
+    {
+      "filename": "ca0e9da5-f5507d00.jpg",
+      "dark_region_drift_mae": 0.0038204502779990435,
+      "bright_lamp_drift_mae": 0.041143838316202164,
+      "bbox_sharpness_ratio": 0.9480430895386964,
+      "bbox_contrast_ratio": 0.9664380752570628
+    },
+    {
+      "filename": "c740132e-3c47b4b5.jpg",
+      "dark_region_drift_mae": 0.0016210281755775213,
+      "bright_lamp_drift_mae": 0.006836188957095146,
+      "bbox_sharpness_ratio": 0.9980538128235381,
+      "bbox_contrast_ratio": 1.019818086293202
+    },
+    {
+      "filename": "c0bdac3c-56f7aff3.jpg",
+      "dark_region_drift_mae": 0.013155173510313034,
+      "bright_lamp_drift_mae": 0.268760085105896,
+      "bbox_sharpness_ratio": 0.5791569592370291,
+      "bbox_contrast_ratio": 0.5971482024997758
+    },
+    {
+      "filename": "b6a7a3ef-1151ebda.jpg",
+      "dark_region_drift_mae": 0.0030643593054264784,
+      "bright_lamp_drift_mae": 0.00351966405287385,
+      "bbox_sharpness_ratio": 0.9476598982437798,
+      "bbox_contrast_ratio": 0.9546683904825641
+    },
+    {
+      "filename": "c6e2af77-d588bb3e.jpg",
+      "dark_region_drift_mae": 0.00842011533677578,
+      "bright_lamp_drift_mae": 0.05484618619084358,
+      "bbox_sharpness_ratio": 0.88764913094326,
+      "bbox_contrast_ratio": 0.9038171685083517
+    },
+    {
+      "filename": "b1db7e22-cfa74dc3.jpg",
+      "dark_region_drift_mae": 0.02029305137693882,
+      "bright_lamp_drift_mae": 0.11567141115665436,
+      "bbox_sharpness_ratio": 0.7524560126160863,
+      "bbox_contrast_ratio": 0.7422666479866364
+    },
+    {
+      "filename": "c486bf3b-6bcde09a.jpg",
+      "dark_region_drift_mae": 0.001304221455939114,
+      "bright_lamp_drift_mae": 0.010325774550437927,
+      "bbox_sharpness_ratio": 0.954715906640595,
+      "bbox_contrast_ratio": 0.9323499080027613
+    },
+    {
+      "filename": "c31aa969-cb2fb9ce.jpg",
+      "dark_region_drift_mae": 0.00019568197603803128,
+      "bright_lamp_drift_mae": 0.002066393382847309,
+      "bbox_sharpness_ratio": 0.9906701812405607,
+      "bbox_contrast_ratio": 0.9890873551386826
+    },
+    {
+      "filename": "b77d1f5b-db4b275d.jpg",
+      "dark_region_drift_mae": 0.0005446122959256172,
+      "bright_lamp_drift_mae": 0.005460299085825682,
+      "bbox_sharpness_ratio": 0.9975503635630801,
+      "bbox_contrast_ratio": 0.9971213153203657
+    },
+    {
+      "filename": "bb4ab21e-60851cf9.jpg",
+      "dark_region_drift_mae": 0.01536038052290678,
+      "bright_lamp_drift_mae": 0.10367202758789062,
+      "bbox_sharpness_ratio": 0.8766016302446504,
+      "bbox_contrast_ratio": 0.8474787447475745
+    },
+    {
+      "filename": "c13ecaa8-69459760.jpg",
+      "dark_region_drift_mae": 0.01898324303328991,
+      "bright_lamp_drift_mae": 0.15781590342521667,
+      "bbox_sharpness_ratio": 0.8993342389513,
+      "bbox_contrast_ratio": 0.8432928897802437
+    },
+    {
+      "filename": "b310be3f-c5d5e18c.jpg",
+      "dark_region_drift_mae": 0.013992137275636196,
+      "bright_lamp_drift_mae": 0.14962773025035858,
+      "bbox_sharpness_ratio": 0.8423737216503138,
+      "bbox_contrast_ratio": 0.8885890498209646
+    },
+    {
+      "filename": "c324e953-ad402fa6.jpg",
+      "dark_region_drift_mae": 0.003822905011475086,
+      "bright_lamp_drift_mae": 0.06429409980773926,
+      "bbox_sharpness_ratio": 0.8946956346215821,
+      "bbox_contrast_ratio": 0.9217786154094579
+    },
+    {
+      "filename": "bd505c1f-26a9accf.jpg",
+      "dark_region_drift_mae": 0.006470202933996916,
+      "bright_lamp_drift_mae": 0.01767965964972973,
+      "bbox_sharpness_ratio": 0.9341737707299035,
+      "bbox_contrast_ratio": 0.9714803147639327
+    },
+    {
+      "filename": "b66c89a6-0e3787ab.jpg",
+      "dark_region_drift_mae": 0.011557985097169876,
+      "bright_lamp_drift_mae": 0.07050519436597824,
+      "bbox_sharpness_ratio": 0.8024646193071929,
+      "bbox_contrast_ratio": 0.7413453944475189
+    },
+    {
+      "filename": "c0885032-0317987c.jpg",
+      "dark_region_drift_mae": 0.002281437162309885,
+      "bright_lamp_drift_mae": 0.0027501212898641825,
+      "bbox_sharpness_ratio": 1.0048148781793125,
+      "bbox_contrast_ratio": 1.0045467130820138
+    },
+    {
+      "filename": "bd9ad5aa-fe1b1a19.jpg",
+      "dark_region_drift_mae": 0.0048052105121314526,
+      "bright_lamp_drift_mae": 0.009179129265248775,
+      "bbox_sharpness_ratio": 0.9892916701215759,
+      "bbox_contrast_ratio": 0.9938017605021204
+    },
+    {
+      "filename": "c31aa969-9a2a8c52.jpg",
+      "dark_region_drift_mae": 0.0064197806641459465,
+      "bright_lamp_drift_mae": 0.04863681644201279,
+      "bbox_sharpness_ratio": 0.9128928163744598,
+      "bbox_contrast_ratio": 0.9182146437510357
+    },
+    {
+      "filename": "bd290539-e1efc276.jpg",
+      "dark_region_drift_mae": 0.00359263364225626,
+      "bright_lamp_drift_mae": 0.012050029821693897,
+      "bbox_sharpness_ratio": 0.9994730058448331,
+      "bbox_contrast_ratio": 1.0031919910069724
+    },
+    {
+      "filename": "b46009c2-f92ccaa1.jpg",
+      "dark_region_drift_mae": 0.012517466209828854,
+      "bright_lamp_drift_mae": 0.16803447902202606,
+      "bbox_sharpness_ratio": 0.6642752410508886,
+      "bbox_contrast_ratio": 0.6882060090836839
+    },
+    {
+      "filename": "b3c4e98b-da58e181.jpg",
+      "dark_region_drift_mae": 0.012247532606124878,
+      "bright_lamp_drift_mae": 0.2056770920753479,
+      "bbox_sharpness_ratio": 0.37120857510597655,
+      "bbox_contrast_ratio": 0.41263877892307554
+    },
+    {
+      "filename": "b7e98aaf-df117cd8.jpg",
+      "dark_region_drift_mae": 0.0013334586983546615,
+      "bright_lamp_drift_mae": 0.037724416702985764,
+      "bbox_sharpness_ratio": 0.917734339907563,
+      "bbox_contrast_ratio": 0.9286800043712579
+    },
+    {
+      "filename": "c3ce46d8-9ca61ff7.jpg",
+      "dark_region_drift_mae": 0.0024053100496530533,
+      "bright_lamp_drift_mae": 0.004766418132930994,
+      "bbox_sharpness_ratio": 0.9828435889459591,
+      "bbox_contrast_ratio": 0.988573097805399
+    },
+    {
+      "filename": "b3f603f2-4a80d188.jpg",
+      "dark_region_drift_mae": 0.01353566162288189,
+      "bright_lamp_drift_mae": 0.01764735020697117,
+      "bbox_sharpness_ratio": 1.0572660215560197,
+      "bbox_contrast_ratio": 0.9923647717599089
+    },
+    {
+      "filename": "c60b6c7a-3bc6fa12.jpg",
+      "dark_region_drift_mae": 0.0006696741911582649,
+      "bright_lamp_drift_mae": 0.01752033270895481,
+      "bbox_sharpness_ratio": 0.9975817140871268,
+      "bbox_contrast_ratio": 0.9955106887368581
+    },
+    {
+      "filename": "bfb11474-87040800.jpg",
+      "dark_region_drift_mae": 0.009160510264337063,
+      "bright_lamp_drift_mae": 0.06354978680610657,
+      "bbox_sharpness_ratio": 0.7486274141442463,
+      "bbox_contrast_ratio": 0.8240796281164987
+    },
+    {
+      "filename": "c6265010-8caa470f.jpg",
+      "dark_region_drift_mae": 0.0021394891664385796,
+      "bright_lamp_drift_mae": 0.007412348408252001,
+      "bbox_sharpness_ratio": 0.9652422595423875,
+      "bbox_contrast_ratio": 0.9635837428558126
+    },
+    {
+      "filename": "c4e2eba0-f32cc5b6.jpg",
+      "dark_region_drift_mae": 0.003975888714194298,
+      "bright_lamp_drift_mae": 0.07721376419067383,
+      "bbox_sharpness_ratio": 0.8127652778338601,
+      "bbox_contrast_ratio": 0.8543596789594233
+    },
+    {
+      "filename": "c977423c-43dddd3b.jpg",
+      "dark_region_drift_mae": 0.009390423074364662,
+      "bright_lamp_drift_mae": 0.02884676121175289,
+      "bbox_sharpness_ratio": 0.9361015229188009,
+      "bbox_contrast_ratio": 0.9774593648770271
+    },
+    {
+      "filename": "b1ca2e5d-84cf9134.jpg",
+      "dark_region_drift_mae": 0.01683291792869568,
+      "bright_lamp_drift_mae": 0.015031916089355946,
+      "bbox_sharpness_ratio": 0.8974302326904068,
+      "bbox_contrast_ratio": 0.9138821393251155
+    },
+    {
+      "filename": "bcef7536-5c2e5a49.jpg",
+      "dark_region_drift_mae": 0.010279448702931404,
+      "bright_lamp_drift_mae": 0.10406515747308731,
+      "bbox_sharpness_ratio": 0.880057315274293,
+      "bbox_contrast_ratio": 0.8554536852226701
+    },
+    {
+      "filename": "b71e9235-4012ac22.jpg",
+      "dark_region_drift_mae": 0.00829000398516655,
+      "bright_lamp_drift_mae": 0.028852568939328194,
+      "bbox_sharpness_ratio": 0.900160725786654,
+      "bbox_contrast_ratio": 0.9433358476217959
+    },
+    {
+      "filename": "c63da3b1-bb66bf72.jpg",
+      "dark_region_drift_mae": 0.0010376309510320425,
+      "bright_lamp_drift_mae": 0.006563635542988777,
+      "bbox_sharpness_ratio": 0.9734289019917671,
+      "bbox_contrast_ratio": 0.9788313390604896
+    },
+    {
+      "filename": "b20b1e63-4d8478a4.jpg",
+      "dark_region_drift_mae": 0.001248340355232358,
+      "bright_lamp_drift_mae": 0.007543671410530806,
+      "bbox_sharpness_ratio": 1.0047774382415338,
+      "bbox_contrast_ratio": 0.9966369282728539
+    },
+    {
+      "filename": "c5b64f27-fc829e64.jpg",
+      "dark_region_drift_mae": 0.00597849115729332,
+      "bright_lamp_drift_mae": 0.05372719094157219,
+      "bbox_sharpness_ratio": 0.9182347976685286,
+      "bbox_contrast_ratio": 0.970533235789898
+    },
+    {
+      "filename": "b7872bf3-ddf64f77.jpg",
+      "dark_region_drift_mae": 0.03842775151133537,
+      "bright_lamp_drift_mae": 0.09298375248908997,
+      "bbox_sharpness_ratio": 0.8671032488349318,
+      "bbox_contrast_ratio": 0.8357686765706033
+    },
+    {
+      "filename": "c0c9ec9a-dad1653f.jpg",
+      "dark_region_drift_mae": 0.008879897184669971,
+      "bright_lamp_drift_mae": 0.05187923461198807,
+      "bbox_sharpness_ratio": 0.8607421690337632,
+      "bbox_contrast_ratio": 0.9147038542050469
+    },
+    {
+      "filename": "c0756468-c4fd9382.jpg",
+      "dark_region_drift_mae": 0.004556638654321432,
+      "bright_lamp_drift_mae": 0.010085574351251125,
+      "bbox_sharpness_ratio": 0.9843473539383543,
+      "bbox_contrast_ratio": 0.9909502813108576
+    },
+    {
+      "filename": "c0625a26-2d4fc27d.jpg",
+      "dark_region_drift_mae": 0.01821005716919899,
+      "bright_lamp_drift_mae": 0.02605546824634075,
+      "bbox_sharpness_ratio": 1.0045975508325393,
+      "bbox_contrast_ratio": 0.9844349277463591
+    },
+    {
+      "filename": "c49d39a3-738d6240.jpg",
+      "dark_region_drift_mae": 0.0018046172335743904,
+      "bright_lamp_drift_mae": 0.03868415579199791,
+      "bbox_sharpness_ratio": 0.9652092716935976,
+      "bbox_contrast_ratio": 0.9927533281043445
+    },
+    {
+      "filename": "b569029a-37e190cc.jpg",
+      "dark_region_drift_mae": 0.017056534066796303,
+      "bright_lamp_drift_mae": 0.14170368015766144,
+      "bbox_sharpness_ratio": 0.99843530478837,
+      "bbox_contrast_ratio": 0.8890009727467431
+    },
+    {
+      "filename": "b2505382-549785d3.jpg",
+      "dark_region_drift_mae": 0.006488369312137365,
+      "bright_lamp_drift_mae": 0.017558682709932327,
+      "bbox_sharpness_ratio": 0.9948168055698456,
+      "bbox_contrast_ratio": 0.9876594996115072
+    },
+    {
+      "filename": "c0c9ec9a-ce2ae421.jpg",
+      "dark_region_drift_mae": 0.0027254493907094,
+      "bright_lamp_drift_mae": 0.018569840118288994,
+      "bbox_sharpness_ratio": 0.9432832856344291,
+      "bbox_contrast_ratio": 0.9550135465703055
+    },
+    {
+      "filename": "bc653df4-b0005237.jpg",
+      "dark_region_drift_mae": 0.0014172351220622659,
+      "bright_lamp_drift_mae": 0.007907658815383911,
+      "bbox_sharpness_ratio": 0.9905225102121603,
+      "bbox_contrast_ratio": 0.9898531854568128
+    },
+    {
+      "filename": "b28fc734-5add25db.jpg",
+      "dark_region_drift_mae": 0.0002937641693279147,
+      "bright_lamp_drift_mae": 0.0024648637045174837,
+      "bbox_sharpness_ratio": 0.9986044699658201,
+      "bbox_contrast_ratio": 0.9981676554530171
+    },
+    {
+      "filename": "b2a0dbe8-85f1894e.jpg",
+      "dark_region_drift_mae": 0.018225979059934616,
+      "bright_lamp_drift_mae": 0.13780352473258972,
+      "bbox_sharpness_ratio": 0.7441934711876542,
+      "bbox_contrast_ratio": 0.7746560236566176
+    },
+    {
+      "filename": "bf02cf02-6168f0d6.jpg",
+      "dark_region_drift_mae": 0.0018660632194951177,
+      "bright_lamp_drift_mae": 0.011642350815236568,
+      "bbox_sharpness_ratio": 0.9745641382463845,
+      "bbox_contrast_ratio": 0.9810069734397857
+    },
+    {
+      "filename": "bae4f394-d4a6c04a.jpg",
+      "dark_region_drift_mae": 0.013626856729388237,
+      "bright_lamp_drift_mae": 0.009573382325470448,
+      "bbox_sharpness_ratio": 1.1547184127144337,
+      "bbox_contrast_ratio": 1.02466602808267
+    },
+    {
+      "filename": "c0625a26-cd00b6b6.jpg",
+      "dark_region_drift_mae": 0.0012760115787386894,
+      "bright_lamp_drift_mae": 0.012439996935427189,
+      "bbox_sharpness_ratio": 0.9971167314891602,
+      "bbox_contrast_ratio": 0.9985888590766344
+    },
+    {
+      "filename": "b258d359-49a3ad31.jpg",
+      "dark_region_drift_mae": 0.004586685448884964,
+      "bright_lamp_drift_mae": 0.07216934114694595,
+      "bbox_sharpness_ratio": 0.8707758206625618,
+      "bbox_contrast_ratio": 0.9062139701995338
+    },
+    {
+      "filename": "c676514a-1f48a274.jpg",
+      "dark_region_drift_mae": 0.0018246625550091267,
+      "bright_lamp_drift_mae": 0.002433530520647764,
+      "bbox_sharpness_ratio": 0.9844093940680331,
+      "bbox_contrast_ratio": 0.9891055057769772
+    },
+    {
+      "filename": "c36ded7c-a435e454.jpg",
+      "dark_region_drift_mae": 0.006064685061573982,
+      "bright_lamp_drift_mae": 0.06048920005559921,
+      "bbox_sharpness_ratio": 0.8898937785241704,
+      "bbox_contrast_ratio": 0.8581378260577635
+    },
+    {
+      "filename": "bf9a1430-3640a531.jpg",
+      "dark_region_drift_mae": 0.002258710330352187,
+      "bright_lamp_drift_mae": 0.008737798780202866,
+      "bbox_sharpness_ratio": 0.9968418295867372,
+      "bbox_contrast_ratio": 1.0039160402599978
+    },
+    {
+      "filename": "c3e4deae-a76258ee.jpg",
+      "dark_region_drift_mae": 0.003252711147069931,
+      "bright_lamp_drift_mae": 0.011167559772729874,
+      "bbox_sharpness_ratio": 0.9999290652771028,
+      "bbox_contrast_ratio": 0.9931774513305593
+    },
+    {
+      "filename": "c0625a26-fc1f04b9.jpg",
+      "dark_region_drift_mae": 0.023845607414841652,
+      "bright_lamp_drift_mae": 0.25483953952789307,
+      "bbox_sharpness_ratio": 0.4795422602893867,
+      "bbox_contrast_ratio": 0.5351097174034057
+    },
+    {
+      "filename": "be41362b-f6a4eb1c.jpg",
+      "dark_region_drift_mae": 0.027253491804003716,
+      "bright_lamp_drift_mae": 0.12043677270412445,
+      "bbox_sharpness_ratio": 0.970202926328475,
+      "bbox_contrast_ratio": 1.0690980465120228
+    },
+    {
+      "filename": "bab0332c-a7074812.jpg",
+      "dark_region_drift_mae": 0.0011049119057133794,
+      "bright_lamp_drift_mae": 0.010817144066095352,
+      "bbox_sharpness_ratio": 0.9991008129580348,
+      "bbox_contrast_ratio": 1.0010837625097169
+    },
+    {
+      "filename": "ca00540c-261a3e99.jpg",
+      "dark_region_drift_mae": 0.01147040817886591,
+      "bright_lamp_drift_mae": 0.07734890282154083,
+      "bbox_sharpness_ratio": 0.8498464963946111,
+      "bbox_contrast_ratio": 0.9096196560606459
+    },
+    {
+      "filename": "b3fbc6ad-4ee78a0d.jpg",
+      "dark_region_drift_mae": 0.006331034004688263,
+      "bright_lamp_drift_mae": 0.009404761716723442,
+      "bbox_sharpness_ratio": 0.9938610880191409,
+      "bbox_contrast_ratio": 0.9928106191985535
+    },
+    {
+      "filename": "b5a8594c-049fa1ef.jpg",
+      "dark_region_drift_mae": 0.0022830788511782885,
+      "bright_lamp_drift_mae": 0.012604184448719025,
+      "bbox_sharpness_ratio": 0.992833190816197,
+      "bbox_contrast_ratio": 0.984284703961568
+    },
+    {
+      "filename": "c16766b6-205384e6.jpg",
+      "dark_region_drift_mae": 0.019456692039966583,
+      "bright_lamp_drift_mae": 0.12283817678689957,
+      "bbox_sharpness_ratio": 0.7514004341655152,
+      "bbox_contrast_ratio": 0.7277376728592082
+    },
+    {
+      "filename": "c25d979a-8467d479.jpg",
+      "dark_region_drift_mae": 0.002073288196697831,
+      "bright_lamp_drift_mae": 0.020810004323720932,
+      "bbox_sharpness_ratio": 0.9587190182923975,
+      "bbox_contrast_ratio": 0.9726036851598905
+    },
+    {
+      "filename": "c5568343-7dfa0efd.jpg",
+      "dark_region_drift_mae": 0.01108549628406763,
+      "bright_lamp_drift_mae": 0.04681159928441048,
+      "bbox_sharpness_ratio": 0.8711666860743248,
+      "bbox_contrast_ratio": 0.8918422587966894
+    },
+    {
+      "filename": "b4b2f8e1-99a5df57.jpg",
+      "dark_region_drift_mae": 0.00017501486581750214,
+      "bright_lamp_drift_mae": 0.002350738039240241,
+      "bbox_sharpness_ratio": 0.9925305145647167,
+      "bbox_contrast_ratio": 0.9920461890779203
+    }
+  ]
+}

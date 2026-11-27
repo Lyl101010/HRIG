@@ -1,0 +1,507 @@
+{
+  "seed": 42,
+  "conf": 0.25,
+  "iou": 0.7,
+  "imgsz": 640,
+  "models": {
+    "D0": "/root/autodl-tmp/hrig_exp/bdd_detect/yolo_ablation_3seed/D0_seed123/weights/best.pt",
+    "D1_20": "/root/autodl-tmp/hrig_exp/bdd_detect/yolo_followup_3seed/D1_20_seed123/weights/best.pt",
+    "D2": "/root/autodl-tmp/hrig_exp/bdd_detect/yolo_ablation_3seed/D2_seed123/weights/best.pt",
+    "D2_res20": "/root/autodl-tmp/hrig_exp/bdd_detect/yolo_followup_3seed/D2_res20_seed123/weights/best.pt",
+    "D3_res20": "/root/autodl-tmp/hrig_exp/bdd_detect/yolo_followup_3seed/D3_res20_seed123/weights/best.pt"
+  },
+  "images": [
+    {
+      "filename": "b4620633-1c10abdb.jpg",
+      "grid": "01_b4620633-1c10abdb_rtest_pred.png",
+      "gt_box_count": 47,
+      "models": {
+        "D0": {
+          "detection_count": 19,
+          "per_class": {
+            "pedestrian": 1,
+            "rider": 0,
+            "car": 8,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 4,
+            "traffic sign": 6
+          }
+        },
+        "D1_20": {
+          "detection_count": 14,
+          "per_class": {
+            "pedestrian": 1,
+            "rider": 0,
+            "car": 8,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 1,
+            "traffic sign": 4
+          }
+        },
+        "D2": {
+          "detection_count": 16,
+          "per_class": {
+            "pedestrian": 0,
+            "rider": 0,
+            "car": 9,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 3,
+            "traffic sign": 4
+          }
+        },
+        "D2_res20": {
+          "detection_count": 17,
+          "per_class": {
+            "pedestrian": 1,
+            "rider": 0,
+            "car": 8,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 3,
+            "traffic sign": 5
+          }
+        },
+        "D3_res20": {
+          "detection_count": 16,
+          "per_class": {
+            "pedestrian": 0,
+            "rider": 0,
+            "car": 9,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 1,
+            "traffic sign": 6
+          }
+        }
+      }
+    },
+    {
+      "filename": "c1025fcf-69509758.jpg",
+      "grid": "02_c1025fcf-69509758_rtest_pred.png",
+      "gt_box_count": 39,
+      "models": {
+        "D0": {
+          "detection_count": 41,
+          "per_class": {
+            "pedestrian": 5,
+            "rider": 4,
+            "car": 11,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 1,
+            "traffic light": 11,
+            "traffic sign": 9
+          }
+        },
+        "D1_20": {
+          "detection_count": 44,
+          "per_class": {
+            "pedestrian": 5,
+            "rider": 4,
+            "car": 17,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 2,
+            "traffic light": 13,
+            "traffic sign": 3
+          }
+        },
+        "D2": {
+          "detection_count": 39,
+          "per_class": {
+            "pedestrian": 4,
+            "rider": 3,
+            "car": 11,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 3,
+            "traffic light": 12,
+            "traffic sign": 6
+          }
+        },
+        "D2_res20": {
+          "detection_count": 36,
+          "per_class": {
+            "pedestrian": 2,
+            "rider": 2,
+            "car": 14,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 2,
+            "traffic light": 10,
+            "traffic sign": 6
+          }
+        },
+        "D3_res20": {
+          "detection_count": 40,
+          "per_class": {
+            "pedestrian": 0,
+            "rider": 4,
+            "car": 16,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 3,
+            "traffic light": 14,
+            "traffic sign": 3
+          }
+        }
+      }
+    },
+    {
+      "filename": "ca28f275-03f8cef5.jpg",
+      "grid": "03_ca28f275-03f8cef5_rtest_pred.png",
+      "gt_box_count": 38,
+      "models": {
+        "D0": {
+          "detection_count": 37,
+          "per_class": {
+            "pedestrian": 0,
+            "rider": 0,
+            "car": 24,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 5,
+            "traffic sign": 8
+          }
+        },
+        "D1_20": {
+          "detection_count": 35,
+          "per_class": {
+            "pedestrian": 0,
+            "rider": 0,
+            "car": 23,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 6,
+            "traffic sign": 6
+          }
+        },
+        "D2": {
+          "detection_count": 34,
+          "per_class": {
+            "pedestrian": 0,
+            "rider": 0,
+            "car": 18,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 5,
+            "traffic sign": 11
+          }
+        },
+        "D2_res20": {
+          "detection_count": 31,
+          "per_class": {
+            "pedestrian": 0,
+            "rider": 0,
+            "car": 19,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 6,
+            "traffic sign": 6
+          }
+        },
+        "D3_res20": {
+          "detection_count": 29,
+          "per_class": {
+            "pedestrian": 0,
+            "rider": 0,
+            "car": 13,
+            "truck": 0,
+            "bus": 1,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 6,
+            "traffic sign": 9
+          }
+        }
+      }
+    },
+    {
+      "filename": "bf8220b9-086e9e29.jpg",
+      "grid": "04_bf8220b9-086e9e29_rtest_pred.png",
+      "gt_box_count": 37,
+      "models": {
+        "D0": {
+          "detection_count": 33,
+          "per_class": {
+            "pedestrian": 3,
+            "rider": 0,
+            "car": 16,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 6,
+            "traffic sign": 8
+          }
+        },
+        "D1_20": {
+          "detection_count": 38,
+          "per_class": {
+            "pedestrian": 3,
+            "rider": 0,
+            "car": 18,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 9,
+            "traffic sign": 8
+          }
+        },
+        "D2": {
+          "detection_count": 35,
+          "per_class": {
+            "pedestrian": 3,
+            "rider": 1,
+            "car": 18,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 1,
+            "traffic light": 7,
+            "traffic sign": 5
+          }
+        },
+        "D2_res20": {
+          "detection_count": 36,
+          "per_class": {
+            "pedestrian": 5,
+            "rider": 0,
+            "car": 15,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 1,
+            "traffic light": 5,
+            "traffic sign": 10
+          }
+        },
+        "D3_res20": {
+          "detection_count": 34,
+          "per_class": {
+            "pedestrian": 3,
+            "rider": 1,
+            "car": 17,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 7,
+            "traffic sign": 6
+          }
+        }
+      }
+    },
+    {
+      "filename": "bbef1eae-960724af.jpg",
+      "grid": "05_bbef1eae-960724af_rtest_pred.png",
+      "gt_box_count": 36,
+      "models": {
+        "D0": {
+          "detection_count": 30,
+          "per_class": {
+            "pedestrian": 0,
+            "rider": 0,
+            "car": 12,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 9,
+            "traffic sign": 9
+          }
+        },
+        "D1_20": {
+          "detection_count": 32,
+          "per_class": {
+            "pedestrian": 0,
+            "rider": 0,
+            "car": 17,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 7,
+            "traffic sign": 8
+          }
+        },
+        "D2": {
+          "detection_count": 29,
+          "per_class": {
+            "pedestrian": 0,
+            "rider": 0,
+            "car": 13,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 8,
+            "traffic sign": 8
+          }
+        },
+        "D2_res20": {
+          "detection_count": 23,
+          "per_class": {
+            "pedestrian": 0,
+            "rider": 0,
+            "car": 10,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 6,
+            "traffic sign": 7
+          }
+        },
+        "D3_res20": {
+          "detection_count": 31,
+          "per_class": {
+            "pedestrian": 0,
+            "rider": 0,
+            "car": 12,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 11,
+            "traffic sign": 8
+          }
+        }
+      }
+    },
+    {
+      "filename": "c96299f2-e7dd8431.jpg",
+      "grid": "06_c96299f2-e7dd8431_rtest_pred.png",
+      "gt_box_count": 35,
+      "models": {
+        "D0": {
+          "detection_count": 36,
+          "per_class": {
+            "pedestrian": 1,
+            "rider": 0,
+            "car": 20,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 11,
+            "traffic sign": 4
+          }
+        },
+        "D1_20": {
+          "detection_count": 37,
+          "per_class": {
+            "pedestrian": 0,
+            "rider": 0,
+            "car": 24,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 8,
+            "traffic sign": 5
+          }
+        },
+        "D2": {
+          "detection_count": 36,
+          "per_class": {
+            "pedestrian": 1,
+            "rider": 0,
+            "car": 21,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 9,
+            "traffic sign": 5
+          }
+        },
+        "D2_res20": {
+          "detection_count": 27,
+          "per_class": {
+            "pedestrian": 0,
+            "rider": 0,
+            "car": 16,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 8,
+            "traffic sign": 3
+          }
+        },
+        "D3_res20": {
+          "detection_count": 30,
+          "per_class": {
+            "pedestrian": 0,
+            "rider": 0,
+            "car": 17,
+            "truck": 0,
+            "bus": 0,
+            "train": 0,
+            "motorcycle": 0,
+            "bicycle": 0,
+            "traffic light": 10,
+            "traffic sign": 3
+          }
+        }
+      }
+    }
+  ]
+}

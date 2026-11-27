@@ -1,0 +1,562 @@
+Fri Nov 27 10:41:02 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.105.08             Driver Version: 580.105.08     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3090        On  |   00000000:4F:00.0 Off |                  N/A |
+| 30%   31C    P8             23W /  350W |       0MiB /  24576MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+HRIGDiffusionGDM: Running in eps-prediction mode
+DiffusionWrapper has 274.06 M params.
+Keeping EMAs of 370.
+making attention of type 'vanilla' with 512 in_channels
+Working with z of shape (1, 3, 128, 128) = 49152 dimensions.
+making attention of type 'vanilla' with 512 in_channels
+Restored from /root/autodl-tmp/hrig_exp/HRIG/HRIGNet/models/first_stage_models/vq-f4/model.ckpt with 0 missing and 55 unexpected keys
+Using first stage also as cond stage.
+GuidingDiffusion: Running in eps-prediction mode
+DiffusionWrapper has 274.06 M params.
+Keeping EMAs of 370.
+making attention of type 'vanilla' with 512 in_channels
+Working with z of shape (1, 3, 128, 128) = 49152 dimensions.
+making attention of type 'vanilla' with 512 in_channels
+Restored from /root/autodl-tmp/hrig_exp/HRIG/HRIGNet/models/first_stage_models/vq-f4/model.ckpt with 0 missing and 55 unexpected keys
+Using first stage also as cond stage.
+Restored from /root/autodl-tmp/hrig_exp/HRIG/HRIGNet/logs/2023-10-19T19-31-52_blender-gdm-rainlayer-hw512-f4-em3/checkpoints/epoch=000099.ckpt with 0 missing and 0 unexpected keys
+Restored from /root/autodl-tmp/hrig_exp/HRIG/HRIGNet/logs/2023-10-21T21-50-57_blender-hrig-rainlayer+masked-gdm512-hw512-hybrid-unet128-em3/checkpoints/epoch=000098.ckpt
+  0%|          | 0/9 [00:00<?, ?it/s]Data shape for DDIM sampling is (1, 3, 128, 128), eta 0.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.28it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.51it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.58it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.60it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.62it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.61it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.61it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.60it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.60it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.61it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.62it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.63it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.63it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.64it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.63it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.62it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.62it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.63it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.63it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.63it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.60it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.59it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.58it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.57it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:03<00:00, 12.57it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:03<00:00, 12.60it/s]
+Data shape for DDIM sampling is (1, 3, 128, 128), eta 1.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.53it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.56it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.57it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.58it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.59it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.61it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.61it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.62it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.62it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.62it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.61it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.60it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.60it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.60it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.59it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.56it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.56it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.56it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.56it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.55it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.56it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.55it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.54it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.54it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:03<00:00, 12.55it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:03<00:00, 12.57it/s]
+ 11%|█         | 1/9 [00:08<01:09,  8.66s/it]Data shape for DDIM sampling is (1, 3, 128, 128), eta 0.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.46it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.58it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.60it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.59it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.56it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.54it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.53it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.54it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.55it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.55it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.55it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.54it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.53it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.53it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.54it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.55it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.54it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.53it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.52it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.52it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.50it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.50it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.51it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.52it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:03<00:00, 12.51it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:03<00:00, 12.53it/s]
+Data shape for DDIM sampling is (1, 3, 128, 128), eta 1.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.46it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.52it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.53it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.54it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.53it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.52it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.51it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.52it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.53it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.53it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.52it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.51it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.50it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.51it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.52it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.53it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.51it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.50it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.50it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.50it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.51it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.50it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.49it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.49it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:03<00:00, 12.50it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:03<00:00, 12.51it/s]
+ 22%|██▏       | 2/9 [00:17<01:00,  8.66s/it]Data shape for DDIM sampling is (1, 3, 128, 128), eta 0.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.33it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.42it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.45it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.47it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.48it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.47it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.47it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.46it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.45it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.46it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.47it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.47it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.47it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.47it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.46it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.46it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.46it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.47it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.48it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.48it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.47it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.47it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.48it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.48it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.48it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.47it/s]
+Data shape for DDIM sampling is (1, 3, 128, 128), eta 1.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.36it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.45it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.47it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.49it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.48it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.47it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.45it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.45it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.44it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.43it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.44it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.44it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.44it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.45it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.46it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.46it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.45it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.45it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.46it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.46it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.46it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.48it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.48it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.47it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.47it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.46it/s]
+ 33%|███▎      | 3/9 [00:26<00:52,  8.68s/it]Data shape for DDIM sampling is (1, 3, 128, 128), eta 0.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.41it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.46it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.48it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.48it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.47it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.45it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.44it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.45it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.46it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.47it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.47it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.47it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.47it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.46it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.46it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.47it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.48it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.47it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.46it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.46it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.46it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.46it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.46it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.47it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.46it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.46it/s]
+Data shape for DDIM sampling is (1, 3, 128, 128), eta 1.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.37it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.43it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.47it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.50it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.52it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.51it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.49it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.49it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.48it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.48it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.48it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.48it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.49it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.50it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.48it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.49it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.49it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.49it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.51it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.50it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.49it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.50it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.50it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.50it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.50it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.49it/s]
+ 44%|████▍     | 4/9 [00:34<00:43,  8.68s/it]Data shape for DDIM sampling is (1, 3, 128, 128), eta 0.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.41it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.48it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.51it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.51it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.51it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.50it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.50it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.49it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.50it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.51it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.50it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.49it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.49it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.50it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.51it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.51it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.50it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.49it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.49it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.51it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.51it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.50it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.50it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.49it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.50it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.50it/s]
+Data shape for DDIM sampling is (1, 3, 128, 128), eta 1.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.39it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.50it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.52it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.53it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.50it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.51it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.49it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.50it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.51it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.52it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.50it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.50it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.49it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.50it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.51it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.51it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.50it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.51it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.50it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.49it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.50it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.51it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.51it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.51it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:03<00:00, 12.50it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:03<00:00, 12.50it/s]
+ 56%|█████▌    | 5/9 [00:43<00:34,  8.68s/it]Data shape for DDIM sampling is (1, 3, 128, 128), eta 0.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.42it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.46it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.47it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.48it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.48it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.49it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.48it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.49it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.48it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.48it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.48it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.49it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.48it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.49it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.49it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.49it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.49it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.49it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.49it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.47it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.46it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.45it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.43it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.44it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.44it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.47it/s]
+Data shape for DDIM sampling is (1, 3, 128, 128), eta 1.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.29it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.38it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.40it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.43it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.44it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.43it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.40it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.41it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.40it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.40it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.38it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.37it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.37it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.38it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.38it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.39it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.40it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.40it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.41it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.40it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.40it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.40it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.41it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.41it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.41it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.40it/s]
+ 67%|██████▋   | 6/9 [00:52<00:26,  8.69s/it]Data shape for DDIM sampling is (1, 3, 128, 128), eta 0.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.26it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.32it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.37it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.40it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.41it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.41it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.42it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.42it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.42it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.41it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.42it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.42it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.42it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.42it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.42it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.43it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.43it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.40it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.40it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.40it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.40it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.40it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.41it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.39it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.38it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.40it/s]
+Data shape for DDIM sampling is (1, 3, 128, 128), eta 1.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.35it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.38it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.39it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.40it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.41it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.39it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.39it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.38it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.39it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.40it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.40it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.39it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.39it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.40it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.41it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.41it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.40it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.40it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.38it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.36it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.37it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.37it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.37it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.38it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.39it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.39it/s]
+ 78%|███████▊  | 7/9 [01:00<00:17,  8.71s/it]Data shape for DDIM sampling is (1, 3, 128, 128), eta 0.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.23it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.33it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.34it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.37it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.38it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.39it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.38it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.39it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.40it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.40it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.41it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.42it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.40it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.39it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.40it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.40it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.39it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.39it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.37it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.37it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.38it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.39it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.40it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.40it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.39it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.39it/s]
+Data shape for DDIM sampling is (1, 3, 128, 128), eta 1.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.23it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.31it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.33it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.34it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.34it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.35it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.36it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.37it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.38it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.39it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.37it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.37it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.38it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.38it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.37it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.37it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.37it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.35it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.35it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.35it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.36it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.37it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.38it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.39it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.38it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.36it/s]
+ 89%|████████▉ | 8/9 [01:09<00:08,  8.73s/it]Data shape for DDIM sampling is (1, 3, 128, 128), eta 0.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.21it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.32it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.37it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.38it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.38it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.37it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.35it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.35it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.36it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.37it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.38it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.39it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.39it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.39it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.39it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.38it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.40it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.39it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.38it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.38it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.35it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.35it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.35it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.36it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.37it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.37it/s]
+Data shape for DDIM sampling is (1, 3, 128, 128), eta 1.0
+Running DDIM Sampling with 50 timesteps
+
+DDIM Sampler:   0%|          | 0/50 [00:00<?, ?it/s][A
+DDIM Sampler:   4%|▍         | 2/50 [00:00<00:03, 12.19it/s][A
+DDIM Sampler:   8%|▊         | 4/50 [00:00<00:03, 12.28it/s][A
+DDIM Sampler:  12%|█▏        | 6/50 [00:00<00:03, 12.30it/s][A
+DDIM Sampler:  16%|█▌        | 8/50 [00:00<00:03, 12.32it/s][A
+DDIM Sampler:  20%|██        | 10/50 [00:00<00:03, 12.34it/s][A
+DDIM Sampler:  24%|██▍       | 12/50 [00:00<00:03, 12.34it/s][A
+DDIM Sampler:  28%|██▊       | 14/50 [00:01<00:02, 12.36it/s][A
+DDIM Sampler:  32%|███▏      | 16/50 [00:01<00:02, 12.39it/s][A
+DDIM Sampler:  36%|███▌      | 18/50 [00:01<00:02, 12.40it/s][A
+DDIM Sampler:  40%|████      | 20/50 [00:01<00:02, 12.38it/s][A
+DDIM Sampler:  44%|████▍     | 22/50 [00:01<00:02, 12.37it/s][A
+DDIM Sampler:  48%|████▊     | 24/50 [00:01<00:02, 12.37it/s][A
+DDIM Sampler:  52%|█████▏    | 26/50 [00:02<00:01, 12.38it/s][A
+DDIM Sampler:  56%|█████▌    | 28/50 [00:02<00:01, 12.37it/s][A
+DDIM Sampler:  60%|██████    | 30/50 [00:02<00:01, 12.36it/s][A
+DDIM Sampler:  64%|██████▍   | 32/50 [00:02<00:01, 12.35it/s][A
+DDIM Sampler:  68%|██████▊   | 34/50 [00:02<00:01, 12.34it/s][A
+DDIM Sampler:  72%|███████▏  | 36/50 [00:02<00:01, 12.34it/s][A
+DDIM Sampler:  76%|███████▌  | 38/50 [00:03<00:00, 12.35it/s][A
+DDIM Sampler:  80%|████████  | 40/50 [00:03<00:00, 12.37it/s][A
+DDIM Sampler:  84%|████████▍ | 42/50 [00:03<00:00, 12.39it/s][A
+DDIM Sampler:  88%|████████▊ | 44/50 [00:03<00:00, 12.38it/s][A
+DDIM Sampler:  92%|█████████▏| 46/50 [00:03<00:00, 12.37it/s][A
+DDIM Sampler:  96%|█████████▌| 48/50 [00:03<00:00, 12.37it/s][A
+DDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.37it/s][ADDIM Sampler: 100%|██████████| 50/50 [00:04<00:00, 12.36it/s]
+100%|██████████| 9/9 [01:18<00:00,  8.74s/it]100%|██████████| 9/9 [01:18<00:00,  8.71s/it]
+Wrote 9 comparison PNG(s)

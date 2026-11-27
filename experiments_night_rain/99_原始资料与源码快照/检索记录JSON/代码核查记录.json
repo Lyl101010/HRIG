@@ -1,0 +1,80 @@
+{
+  "checked_on": "2026-10-26",
+  "scope": "Literature review and static source audit. No model training, GPU memory benchmark, or completed dynamic autograd probe.",
+  "sources": [
+    {
+      "method": "TPSeNCE",
+      "commit": "d0b8e765d3fe95288f5697ff4779441042b9abb6",
+      "pinned_source_matches_inspected_source": true,
+      "path": "models/cut_model.py",
+      "url": "https://github.com/ShenZheng2000/TPSeNCE/blob/d0b8e765d3fe95288f5697ff4779441042b9abb6/models/cut_model.py",
+      "findings": [
+        {
+          "lines": [
+            137,
+            141,
+            210,
+            212,
+            226
+          ],
+          "finding": "Generator update freezes the discriminator; TPS calculation detaches fake_B. Static analysis indicates TPS is disconnected from generator parameters in this update."
+        },
+        {
+          "finding": "Paper section 3.5 specifies TPS weight 0.1; train.sh passes lambda_TRI 1.0."
+        }
+      ]
+    },
+    {
+      "method": "SUSTechGAN",
+      "commit": "9d1a2d466f3271732bda022abbfdd9be208470ca",
+      "pinned_source_matches_inspected_source": true,
+      "path": "models/cycle_gan_model.py",
+      "url": "https://github.com/sustech-isus/SUSTechGAN/blob/9d1a2d466f3271732bda022abbfdd9be208470ca/models/cycle_gan_model.py",
+      "findings": [
+        {
+          "lines": [
+            177
+          ],
+          "finding": "Published main generator loss includes GAN, cycle and identity terms; detector loss described in paper is absent from this path."
+        },
+        {
+          "path": "models/networks.py",
+          "lines": [
+            121,
+            124,
+            126,
+            132
+          ],
+          "finding": "Generator factory and default CycleGAN caller/options are inconsistent."
+        }
+      ]
+    },
+    {
+      "method": "CycleGAN-Turbo",
+      "commit": "86f54146590ffb4543c8cf85b5a36657da670924",
+      "path": "src/train_cyclegan_turbo.py",
+      "url": "https://github.com/GaParmar/img2img-turbo/blob/86f54146590ffb4543c8cf85b5a36657da670924/src/train_cyclegan_turbo.py",
+      "findings": [
+        {
+          "lines": [
+            39,
+            40,
+            41,
+            42
+          ],
+          "finding": "Training master branch sets weight_dtype=torch.float32."
+        }
+      ],
+      "mixed_precision_pr": {
+        "url": "https://github.com/GaParmar/img2img-turbo/pull/30",
+        "state": "open",
+        "merged": false
+      }
+    }
+  ],
+  "unmeasured": [
+    "BDD100K joint night/weather counts",
+    "Night-to-night rain synthesis quality",
+    "Single-A10 training throughput and peak VRAM"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "count": 400,
+  "halo_radius": 1.2,
+  "streak_boost": 1.35,
+  "mean_mask_coverage": 0.4162881401909722,
+  "mean_mask_weight": 0.25179630949706194,
+  "exact_orig_pixel_fraction": 0.5837118598090277,
+  "total_seconds": 26.639475505799055
+}

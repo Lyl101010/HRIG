@@ -1,0 +1,945 @@
+{
+  "seed": 42,
+  "hrig_seed": 43,
+  "precision": 16,
+  "ddim_steps": 50,
+  "guide": {
+    "config_sha256": "d6d1127680e758d2f8965a5df36b673563a4c9770ff1ab4fc7ae8bc6a4d9a607",
+    "checkpoint_files": [
+      [
+        4607066704,
+        1697883371000000000
+      ],
+      [
+        756175527,
+        1795583146462907690
+      ]
+    ],
+    "ddim_steps": 20,
+    "ddim_eta": 0.0
+  },
+  "samples": [
+    {
+      "id": "01_warm_yellow_street_10mm",
+      "source": "real",
+      "background": "/root/autodl-tmp/phase1_scripts/phase1_inputs/inputs/01_warm_yellow_street.png",
+      "rain_mask": "/root/autodl-tmp/hrig_exp/data/hri_rain_streaks/masks/wind_0/light/hri_citystreet_10mm_frame0010.png",
+      "intensity": "10",
+      "crop_origin": [
+        0,
+        0
+      ],
+      "arms": {
+        "B0_eta1": {
+          "dark_luma_drift_median": 0.18492038547992706,
+          "dark_luma_drift_mae": 0.1838718056678772,
+          "lamp_luma_mae": 0.05603284016251564,
+          "lamp_chroma_mae": 0.031066950410604477,
+          "rain_detail_energy": 0.06141918897628784,
+          "nonrain_psnr": 19.117960103169107,
+          "dark_pixels": 32145,
+          "lamp_pixels": 7773,
+          "rain_pixels": 12658,
+          "ddim_eta": 1.0
+        },
+        "B1_eta0": {
+          "dark_luma_drift_median": 0.2183852642774582,
+          "dark_luma_drift_mae": 0.21467316150665283,
+          "lamp_luma_mae": 0.050039827823638916,
+          "lamp_chroma_mae": 0.03304149955511093,
+          "rain_detail_energy": 0.062239162623882294,
+          "nonrain_psnr": 16.89050283035321,
+          "dark_pixels": 32145,
+          "lamp_pixels": 7773,
+          "rain_pixels": 12658,
+          "ddim_eta": 0.0
+        },
+        "Stage1": {
+          "dark_luma_drift_median": 0.13755249977111816,
+          "dark_luma_drift_mae": 0.14732420444488525,
+          "lamp_luma_mae": 0.07354139536619186,
+          "lamp_chroma_mae": 0.04823881387710571,
+          "rain_detail_energy": 0.05513128638267517,
+          "nonrain_psnr": 15.72857571099798,
+          "dark_pixels": 32145,
+          "lamp_pixels": 7773,
+          "rain_pixels": 12658,
+          "ddim_eta": 0.0
+        },
+        "Stage2": {
+          "dark_luma_drift_median": 0.2460775077342987,
+          "dark_luma_drift_mae": 0.25800657272338867,
+          "lamp_luma_mae": 0.09561850875616074,
+          "lamp_chroma_mae": 0.061673060059547424,
+          "rain_detail_energy": 0.05813083052635193,
+          "nonrain_psnr": 11.837945260852042,
+          "dark_pixels": 32145,
+          "lamp_pixels": 7773,
+          "rain_pixels": 12658,
+          "ddim_eta": 0.0
+        },
+        "Stage2_zero_guide": {
+          "dark_luma_drift_median": 0.3692760765552521,
+          "dark_luma_drift_mae": 0.3804618716239929,
+          "lamp_luma_mae": 0.12164232134819031,
+          "lamp_chroma_mae": 0.08314017206430435,
+          "rain_detail_energy": 0.05709221586585045,
+          "nonrain_psnr": 8.976304610094406,
+          "dark_pixels": 32145,
+          "lamp_pixels": 7773,
+          "rain_pixels": 12658,
+          "ddim_eta": 0.0
+        }
+      },
+      "comparison_png": "01_warm_yellow_street_10mm.png",
+      "stage2_vs_zero_guide_rain_diff": 0.09843476116657257
+    },
+    {
+      "id": "01_warm_yellow_street_50mm",
+      "source": "real",
+      "background": "/root/autodl-tmp/phase1_scripts/phase1_inputs/inputs/01_warm_yellow_street.png",
+      "rain_mask": "/root/autodl-tmp/hrig_exp/data/hri_rain_streaks/masks/wind_0/medium/hri_citystreet_50mm_frame0010.png",
+      "intensity": "50",
+      "crop_origin": [
+        0,
+        0
+      ],
+      "arms": {
+        "B0_eta1": {
+          "dark_luma_drift_median": 0.15689411759376526,
+          "dark_luma_drift_mae": 0.16013678908348083,
+          "lamp_luma_mae": 0.07351866364479065,
+          "lamp_chroma_mae": 0.0392831452190876,
+          "rain_detail_energy": 0.06661230325698853,
+          "nonrain_psnr": 19.41694359241012,
+          "dark_pixels": 30251,
+          "lamp_pixels": 7773,
+          "rain_pixels": 32069,
+          "ddim_eta": 1.0
+        },
+        "B1_eta0": {
+          "dark_luma_drift_median": 0.1840917468070984,
+          "dark_luma_drift_mae": 0.1887911707162857,
+          "lamp_luma_mae": 0.06169458106160164,
+          "lamp_chroma_mae": 0.041263408958911896,
+          "rain_detail_energy": 0.06462865322828293,
+          "nonrain_psnr": 17.125183637894818,
+          "dark_pixels": 30251,
+          "lamp_pixels": 7773,
+          "rain_pixels": 32069,
+          "ddim_eta": 0.0
+        },
+        "Stage1": {
+          "dark_luma_drift_median": 0.12109432369470596,
+          "dark_luma_drift_mae": 0.1283738762140274,
+          "lamp_luma_mae": 0.0667167603969574,
+          "lamp_chroma_mae": 0.04744299128651619,
+          "rain_detail_energy": 0.05627663806080818,
+          "nonrain_psnr": 16.984518758296257,
+          "dark_pixels": 30251,
+          "lamp_pixels": 7773,
+          "rain_pixels": 32069,
+          "ddim_eta": 0.0
+        },
+        "Stage2": {
+          "dark_luma_drift_median": 0.22592607140541077,
+          "dark_luma_drift_mae": 0.23471470177173615,
+          "lamp_luma_mae": 0.09158357977867126,
+          "lamp_chroma_mae": 0.061884790658950806,
+          "rain_detail_energy": 0.06073157489299774,
+          "nonrain_psnr": 12.105710185508642,
+          "dark_pixels": 30251,
+          "lamp_pixels": 7773,
+          "rain_pixels": 32069,
+          "ddim_eta": 0.0
+        },
+        "Stage2_zero_guide": {
+          "dark_luma_drift_median": 0.31785911321640015,
+          "dark_luma_drift_mae": 0.3272989094257355,
+          "lamp_luma_mae": 0.1125861331820488,
+          "lamp_chroma_mae": 0.07908681780099869,
+          "rain_detail_energy": 0.05934648960828781,
+          "nonrain_psnr": 9.61419618245187,
+          "dark_pixels": 30251,
+          "lamp_pixels": 7773,
+          "rain_pixels": 32069,
+          "ddim_eta": 0.0
+        }
+      },
+      "comparison_png": "01_warm_yellow_street_50mm.png",
+      "stage2_vs_zero_guide_rain_diff": 0.07844442129135132
+    },
+    {
+      "id": "01_warm_yellow_street_100mm",
+      "source": "real",
+      "background": "/root/autodl-tmp/phase1_scripts/phase1_inputs/inputs/01_warm_yellow_street.png",
+      "rain_mask": "/root/autodl-tmp/hrig_exp/data/hri_rain_streaks/masks/wind_0/heavy/hri_citystreet_100mm_frame0010.png",
+      "intensity": "100",
+      "crop_origin": [
+        0,
+        0
+      ],
+      "arms": {
+        "B0_eta1": {
+          "dark_luma_drift_median": 0.1520560383796692,
+          "dark_luma_drift_mae": 0.15384890139102936,
+          "lamp_luma_mae": 0.07709282636642456,
+          "lamp_chroma_mae": 0.04157127067446709,
+          "rain_detail_energy": 0.0652662143111229,
+          "nonrain_psnr": 19.2986116341732,
+          "dark_pixels": 29149,
+          "lamp_pixels": 7773,
+          "rain_pixels": 40564,
+          "ddim_eta": 1.0
+        },
+        "B1_eta0": {
+          "dark_luma_drift_median": 0.19583359360694885,
+          "dark_luma_drift_mae": 0.19919909536838531,
+          "lamp_luma_mae": 0.06653711199760437,
+          "lamp_chroma_mae": 0.043175701051950455,
+          "rain_detail_energy": 0.06892135739326477,
+          "nonrain_psnr": 16.879211744612476,
+          "dark_pixels": 29149,
+          "lamp_pixels": 7773,
+          "rain_pixels": 40564,
+          "ddim_eta": 0.0
+        },
+        "Stage1": {
+          "dark_luma_drift_median": 0.11632492393255234,
+          "dark_luma_drift_mae": 0.12409891933202744,
+          "lamp_luma_mae": 0.07004858553409576,
+          "lamp_chroma_mae": 0.04889662191271782,
+          "rain_detail_energy": 0.06013974919915199,
+          "nonrain_psnr": 17.537961063078377,
+          "dark_pixels": 29149,
+          "lamp_pixels": 7773,
+          "rain_pixels": 40564,
+          "ddim_eta": 0.0
+        },
+        "Stage2": {
+          "dark_luma_drift_median": 0.223646879196167,
+          "dark_luma_drift_mae": 0.2335304319858551,
+          "lamp_luma_mae": 0.09205450117588043,
+          "lamp_chroma_mae": 0.06261776387691498,
+          "rain_detail_energy": 0.06425326317548752,
+          "nonrain_psnr": 12.275950025359418,
+          "dark_pixels": 29149,
+          "lamp_pixels": 7773,
+          "rain_pixels": 40564,
+          "ddim_eta": 0.0
+        },
+        "Stage2_zero_guide": {
+          "dark_luma_drift_median": 0.30577340722084045,
+          "dark_luma_drift_mae": 0.31679385900497437,
+          "lamp_luma_mae": 0.11041741073131561,
+          "lamp_chroma_mae": 0.0777408555150032,
+          "rain_detail_energy": 0.0621691532433033,
+          "nonrain_psnr": 9.94725081553234,
+          "dark_pixels": 29149,
+          "lamp_pixels": 7773,
+          "rain_pixels": 40564,
+          "ddim_eta": 0.0
+        }
+      },
+      "comparison_png": "01_warm_yellow_street_100mm.png",
+      "stage2_vs_zero_guide_rain_diff": 0.07180315256118774
+    },
+    {
+      "id": "03_tree_lined_night_road_10mm",
+      "source": "real",
+      "background": "/root/autodl-tmp/phase1_scripts/phase1_inputs/inputs/03_tree_lined_night_road.png",
+      "rain_mask": "/root/autodl-tmp/hrig_exp/data/hri_rain_streaks/masks/wind_0/light/hri_citystreet_10mm_frame0010.png",
+      "intensity": "10",
+      "crop_origin": [
+        0,
+        0
+      ],
+      "arms": {
+        "B0_eta1": {
+          "dark_luma_drift_median": 0.10019063949584961,
+          "dark_luma_drift_mae": 0.09945863485336304,
+          "lamp_luma_mae": 0.06286579370498657,
+          "lamp_chroma_mae": 0.028434671461582184,
+          "rain_detail_energy": 0.03086143732070923,
+          "nonrain_psnr": 20.83726312457454,
+          "dark_pixels": 106899,
+          "lamp_pixels": 698,
+          "rain_pixels": 12658,
+          "ddim_eta": 1.0
+        },
+        "B1_eta0": {
+          "dark_luma_drift_median": 0.18186023831367493,
+          "dark_luma_drift_mae": 0.18051575124263763,
+          "lamp_luma_mae": 0.06971628218889236,
+          "lamp_chroma_mae": 0.03232217952609062,
+          "rain_detail_energy": 0.03554146736860275,
+          "nonrain_psnr": 15.483800660781725,
+          "dark_pixels": 106899,
+          "lamp_pixels": 698,
+          "rain_pixels": 12658,
+          "ddim_eta": 0.0
+        },
+        "Stage1": {
+          "dark_luma_drift_median": 0.06052164360880852,
+          "dark_luma_drift_mae": 0.061833012849092484,
+          "lamp_luma_mae": 0.0759369507431984,
+          "lamp_chroma_mae": 0.03864437714219093,
+          "rain_detail_energy": 0.027441902086138725,
+          "nonrain_psnr": 23.262099528441947,
+          "dark_pixels": 106899,
+          "lamp_pixels": 698,
+          "rain_pixels": 12658,
+          "ddim_eta": 0.0
+        },
+        "Stage2": {
+          "dark_luma_drift_median": 0.10409535467624664,
+          "dark_luma_drift_mae": 0.10606933385133743,
+          "lamp_luma_mae": 0.07557458430528641,
+          "lamp_chroma_mae": 0.03573574498295784,
+          "rain_detail_energy": 0.0314934141933918,
+          "nonrain_psnr": 18.810145187207517,
+          "dark_pixels": 106899,
+          "lamp_pixels": 698,
+          "rain_pixels": 12658,
+          "ddim_eta": 0.0
+        },
+        "Stage2_zero_guide": {
+          "dark_luma_drift_median": 0.15864451229572296,
+          "dark_luma_drift_mae": 0.16089315712451935,
+          "lamp_luma_mae": 0.09034238010644913,
+          "lamp_chroma_mae": 0.04053228348493576,
+          "rain_detail_energy": 0.032114382833242416,
+          "nonrain_psnr": 15.415147564331516,
+          "dark_pixels": 106899,
+          "lamp_pixels": 698,
+          "rain_pixels": 12658,
+          "ddim_eta": 0.0
+        }
+      },
+      "comparison_png": "03_tree_lined_night_road_10mm.png",
+      "stage2_vs_zero_guide_rain_diff": 0.056051261723041534
+    },
+    {
+      "id": "03_tree_lined_night_road_50mm",
+      "source": "real",
+      "background": "/root/autodl-tmp/phase1_scripts/phase1_inputs/inputs/03_tree_lined_night_road.png",
+      "rain_mask": "/root/autodl-tmp/hrig_exp/data/hri_rain_streaks/masks/wind_0/medium/hri_citystreet_50mm_frame0010.png",
+      "intensity": "50",
+      "crop_origin": [
+        0,
+        0
+      ],
+      "arms": {
+        "B0_eta1": {
+          "dark_luma_drift_median": 0.11565887182950974,
+          "dark_luma_drift_mae": 0.11421997100114822,
+          "lamp_luma_mae": 0.07634106278419495,
+          "lamp_chroma_mae": 0.039959266781806946,
+          "rain_detail_energy": 0.03293529152870178,
+          "nonrain_psnr": 19.692246458467494,
+          "dark_pixels": 98578,
+          "lamp_pixels": 698,
+          "rain_pixels": 32069,
+          "ddim_eta": 1.0
+        },
+        "B1_eta0": {
+          "dark_luma_drift_median": 0.18985110521316528,
+          "dark_luma_drift_mae": 0.18883095681667328,
+          "lamp_luma_mae": 0.08818482607603073,
+          "lamp_chroma_mae": 0.045020729303359985,
+          "rain_detail_energy": 0.03534567356109619,
+          "nonrain_psnr": 14.970266319451218,
+          "dark_pixels": 98578,
+          "lamp_pixels": 698,
+          "rain_pixels": 32069,
+          "ddim_eta": 0.0
+        },
+        "Stage1": {
+          "dark_luma_drift_median": 0.06463208049535751,
+          "dark_luma_drift_mae": 0.06661999225616455,
+          "lamp_luma_mae": 0.09006884694099426,
+          "lamp_chroma_mae": 0.0446154959499836,
+          "rain_detail_energy": 0.026032257825136185,
+          "nonrain_psnr": 23.111598837323058,
+          "dark_pixels": 98578,
+          "lamp_pixels": 698,
+          "rain_pixels": 32069,
+          "ddim_eta": 0.0
+        },
+        "Stage2": {
+          "dark_luma_drift_median": 0.11542031168937683,
+          "dark_luma_drift_mae": 0.11756452172994614,
+          "lamp_luma_mae": 0.08849623799324036,
+          "lamp_chroma_mae": 0.04558049887418747,
+          "rain_detail_energy": 0.031077368184924126,
+          "nonrain_psnr": 18.175924048571833,
+          "dark_pixels": 98578,
+          "lamp_pixels": 698,
+          "rain_pixels": 32069,
+          "ddim_eta": 0.0
+        },
+        "Stage2_zero_guide": {
+          "dark_luma_drift_median": 0.16410766541957855,
+          "dark_luma_drift_mae": 0.1663435846567154,
+          "lamp_luma_mae": 0.09348095208406448,
+          "lamp_chroma_mae": 0.051156848669052124,
+          "rain_detail_energy": 0.03181545436382294,
+          "nonrain_psnr": 15.280356436279467,
+          "dark_pixels": 98578,
+          "lamp_pixels": 698,
+          "rain_pixels": 32069,
+          "ddim_eta": 0.0
+        }
+      },
+      "comparison_png": "03_tree_lined_night_road_50mm.png",
+      "stage2_vs_zero_guide_rain_diff": 0.05012531951069832
+    },
+    {
+      "id": "03_tree_lined_night_road_100mm",
+      "source": "real",
+      "background": "/root/autodl-tmp/phase1_scripts/phase1_inputs/inputs/03_tree_lined_night_road.png",
+      "rain_mask": "/root/autodl-tmp/hrig_exp/data/hri_rain_streaks/masks/wind_0/heavy/hri_citystreet_100mm_frame0010.png",
+      "intensity": "100",
+      "crop_origin": [
+        0,
+        0
+      ],
+      "arms": {
+        "B0_eta1": {
+          "dark_luma_drift_median": 0.12207955121994019,
+          "dark_luma_drift_mae": 0.12083534896373749,
+          "lamp_luma_mae": 0.08218959718942642,
+          "lamp_chroma_mae": 0.04651603102684021,
+          "rain_detail_energy": 0.03282826766371727,
+          "nonrain_psnr": 19.277694851514976,
+          "dark_pixels": 94930,
+          "lamp_pixels": 698,
+          "rain_pixels": 40564,
+          "ddim_eta": 1.0
+        },
+        "B1_eta0": {
+          "dark_luma_drift_median": 0.1965433657169342,
+          "dark_luma_drift_mae": 0.19548283517360687,
+          "lamp_luma_mae": 0.07845807820558548,
+          "lamp_chroma_mae": 0.048978980630636215,
+          "rain_detail_energy": 0.03719204664230347,
+          "nonrain_psnr": 14.753450954831784,
+          "dark_pixels": 94930,
+          "lamp_pixels": 698,
+          "rain_pixels": 40564,
+          "ddim_eta": 0.0
+        },
+        "Stage1": {
+          "dark_luma_drift_median": 0.06486150622367859,
+          "dark_luma_drift_mae": 0.0666281208395958,
+          "lamp_luma_mae": 0.09107166528701782,
+          "lamp_chroma_mae": 0.0503743439912796,
+          "rain_detail_energy": 0.027259426191449165,
+          "nonrain_psnr": 23.320139965729112,
+          "dark_pixels": 94930,
+          "lamp_pixels": 698,
+          "rain_pixels": 40564,
+          "ddim_eta": 0.0
+        },
+        "Stage2": {
+          "dark_luma_drift_median": 0.1180853396654129,
+          "dark_luma_drift_mae": 0.12050940841436386,
+          "lamp_luma_mae": 0.08212974667549133,
+          "lamp_chroma_mae": 0.04870127886533737,
+          "rain_detail_energy": 0.032771579921245575,
+          "nonrain_psnr": 18.068063741076138,
+          "dark_pixels": 94930,
+          "lamp_pixels": 698,
+          "rain_pixels": 40564,
+          "ddim_eta": 0.0
+        },
+        "Stage2_zero_guide": {
+          "dark_luma_drift_median": 0.16439567506313324,
+          "dark_luma_drift_mae": 0.1668279767036438,
+          "lamp_luma_mae": 0.08721457421779633,
+          "lamp_chroma_mae": 0.052692387253046036,
+          "rain_detail_energy": 0.03337608277797699,
+          "nonrain_psnr": 15.351883403710215,
+          "dark_pixels": 94930,
+          "lamp_pixels": 698,
+          "rain_pixels": 40564,
+          "ddim_eta": 0.0
+        }
+      },
+      "comparison_png": "03_tree_lined_night_road_100mm.png",
+      "stage2_vs_zero_guide_rain_diff": 0.04747692495584488
+    },
+    {
+      "id": "hri_00000",
+      "source": "hri",
+      "background": "clean/japanesestreet/camera9/background/frame_0040.jpg",
+      "ground_truth": "rainy/japanesestreet/camera9/25mm/wind_0_0_0_0/rainy_image/frame_0040.png",
+      "intensity": "25",
+      "crop_origin": [
+        768,
+        256
+      ],
+      "arms": {
+        "B0_eta1": {
+          "dark_luma_drift_median": 0.17586585879325867,
+          "dark_luma_drift_mae": 0.18487265706062317,
+          "lamp_luma_mae": 0.11741293221712112,
+          "lamp_chroma_mae": 0.05300406739115715,
+          "rain_detail_energy": 0.04846717789769173,
+          "nonrain_psnr": 16.37221115115959,
+          "dark_pixels": 39893,
+          "lamp_pixels": 2510,
+          "rain_pixels": 106824,
+          "rain_gt_mae": 0.12960149347782135,
+          "ddim_eta": 1.0
+        },
+        "B1_eta0": {
+          "dark_luma_drift_median": 0.2337607741355896,
+          "dark_luma_drift_mae": 0.24319617450237274,
+          "lamp_luma_mae": 0.10985506325960159,
+          "lamp_chroma_mae": 0.06691980361938477,
+          "rain_detail_energy": 0.05471333488821983,
+          "nonrain_psnr": 13.921310772027232,
+          "dark_pixels": 39893,
+          "lamp_pixels": 2510,
+          "rain_pixels": 106824,
+          "rain_gt_mae": 0.1748979538679123,
+          "ddim_eta": 0.0
+        },
+        "Stage1": {
+          "dark_luma_drift_median": 0.051682136952877045,
+          "dark_luma_drift_mae": 0.06450041383504868,
+          "lamp_luma_mae": 0.13352297246456146,
+          "lamp_chroma_mae": 0.05863940343260765,
+          "rain_detail_energy": 0.04265078902244568,
+          "nonrain_psnr": 22.67824247068716,
+          "dark_pixels": 39893,
+          "lamp_pixels": 2510,
+          "rain_pixels": 106824,
+          "rain_gt_mae": 0.0818590372800827,
+          "ddim_eta": 0.0
+        },
+        "Stage2": {
+          "dark_luma_drift_median": 0.14548128843307495,
+          "dark_luma_drift_mae": 0.16081620752811432,
+          "lamp_luma_mae": 0.10911592841148376,
+          "lamp_chroma_mae": 0.04677991941571236,
+          "rain_detail_energy": 0.0497782863676548,
+          "nonrain_psnr": 16.71943385817706,
+          "dark_pixels": 39893,
+          "lamp_pixels": 2510,
+          "rain_pixels": 106824,
+          "rain_gt_mae": 0.11663111299276352,
+          "ddim_eta": 0.0
+        },
+        "Stage2_zero_guide": {
+          "dark_luma_drift_median": 0.19712033867835999,
+          "dark_luma_drift_mae": 0.21117453277111053,
+          "lamp_luma_mae": 0.10441983491182327,
+          "lamp_chroma_mae": 0.041634153574705124,
+          "rain_detail_energy": 0.048961494117975235,
+          "nonrain_psnr": 14.67135849605165,
+          "dark_pixels": 39893,
+          "lamp_pixels": 2510,
+          "rain_pixels": 106824,
+          "rain_gt_mae": 0.1510258913040161,
+          "ddim_eta": 0.0
+        }
+      },
+      "comparison_png": "hri_00000.png",
+      "stage2_vs_zero_guide_rain_diff": 0.04693092778325081
+    },
+    {
+      "id": "hri_00001",
+      "source": "hri",
+      "background": "clean/japanesestreet/camera10/background/frame_0060.jpg",
+      "ground_truth": "rainy/japanesestreet/camera10/25mm/wind_0_0_0_0/rainy_image/frame_0060.png",
+      "intensity": "25",
+      "crop_origin": [
+        768,
+        256
+      ],
+      "arms": {
+        "B0_eta1": {
+          "dark_luma_drift_median": 0.235305517911911,
+          "dark_luma_drift_mae": 0.24462838470935822,
+          "lamp_luma_mae": 0.08698425441980362,
+          "lamp_chroma_mae": 0.045206114649772644,
+          "rain_detail_energy": 0.05327476188540459,
+          "nonrain_psnr": 14.343973398421145,
+          "dark_pixels": 29238,
+          "lamp_pixels": 2137,
+          "rain_pixels": 135189,
+          "rain_gt_mae": 0.15042893588542938,
+          "ddim_eta": 1.0
+        },
+        "B1_eta0": {
+          "dark_luma_drift_median": 0.2902718186378479,
+          "dark_luma_drift_mae": 0.28953903913497925,
+          "lamp_luma_mae": 0.09057148545980453,
+          "lamp_chroma_mae": 0.057804882526397705,
+          "rain_detail_energy": 0.059383638203144073,
+          "nonrain_psnr": 12.770852796689493,
+          "dark_pixels": 29238,
+          "lamp_pixels": 2137,
+          "rain_pixels": 135189,
+          "rain_gt_mae": 0.18433967232704163,
+          "ddim_eta": 0.0
+        },
+        "Stage1": {
+          "dark_luma_drift_median": 0.051990214735269547,
+          "dark_luma_drift_mae": 0.061574265360832214,
+          "lamp_luma_mae": 0.09557951241731644,
+          "lamp_chroma_mae": 0.05362646281719208,
+          "rain_detail_energy": 0.042568646371364594,
+          "nonrain_psnr": 23.910508065015783,
+          "dark_pixels": 29238,
+          "lamp_pixels": 2137,
+          "rain_pixels": 135189,
+          "rain_gt_mae": 0.09434162825345993,
+          "ddim_eta": 0.0
+        },
+        "Stage2": {
+          "dark_luma_drift_median": 0.1323874592781067,
+          "dark_luma_drift_mae": 0.14345130324363708,
+          "lamp_luma_mae": 0.09573148190975189,
+          "lamp_chroma_mae": 0.0471576526761055,
+          "rain_detail_energy": 0.05236060172319412,
+          "nonrain_psnr": 18.443875154005642,
+          "dark_pixels": 29238,
+          "lamp_pixels": 2137,
+          "rain_pixels": 135189,
+          "rain_gt_mae": 0.09108956903219223,
+          "ddim_eta": 0.0
+        },
+        "Stage2_zero_guide": {
+          "dark_luma_drift_median": 0.17665205895900726,
+          "dark_luma_drift_mae": 0.18531446158885956,
+          "lamp_luma_mae": 0.0929526537656784,
+          "lamp_chroma_mae": 0.044842202216386795,
+          "rain_detail_energy": 0.05235910415649414,
+          "nonrain_psnr": 16.403739691391127,
+          "dark_pixels": 29238,
+          "lamp_pixels": 2137,
+          "rain_pixels": 135189,
+          "rain_gt_mae": 0.11181050539016724,
+          "ddim_eta": 0.0
+        }
+      },
+      "comparison_png": "hri_00001.png",
+      "stage2_vs_zero_guide_rain_diff": 0.042311444878578186
+    },
+    {
+      "id": "hri_00002",
+      "source": "hri",
+      "background": "clean/japanesestreet/camera9/background/frame_0020.jpg",
+      "ground_truth": "rainy/japanesestreet/camera9/50mm/wind_0_0_0_0/rainy_image/frame_0020.png",
+      "intensity": "50",
+      "crop_origin": [
+        768,
+        256
+      ],
+      "arms": {
+        "B0_eta1": {
+          "dark_luma_drift_median": 0.1942882239818573,
+          "dark_luma_drift_mae": 0.20165565609931946,
+          "lamp_luma_mae": 0.12159949541091919,
+          "lamp_chroma_mae": 0.05527566373348236,
+          "rain_detail_energy": 0.04866691678762436,
+          "nonrain_psnr": 15.783309364660827,
+          "dark_pixels": 37734,
+          "lamp_pixels": 2513,
+          "rain_pixels": 115689,
+          "rain_gt_mae": 0.1205509677529335,
+          "ddim_eta": 1.0
+        },
+        "B1_eta0": {
+          "dark_luma_drift_median": 0.25462907552719116,
+          "dark_luma_drift_mae": 0.26311421394348145,
+          "lamp_luma_mae": 0.11344706267118454,
+          "lamp_chroma_mae": 0.07125121355056763,
+          "rain_detail_energy": 0.05484582483768463,
+          "nonrain_psnr": 13.431706978405149,
+          "dark_pixels": 37734,
+          "lamp_pixels": 2513,
+          "rain_pixels": 115689,
+          "rain_gt_mae": 0.16242404282093048,
+          "ddim_eta": 0.0
+        },
+        "Stage1": {
+          "dark_luma_drift_median": 0.05277662351727486,
+          "dark_luma_drift_mae": 0.06658680737018585,
+          "lamp_luma_mae": 0.1343139261007309,
+          "lamp_chroma_mae": 0.06255628168582916,
+          "rain_detail_energy": 0.04199220985174179,
+          "nonrain_psnr": 22.481815017495673,
+          "dark_pixels": 37734,
+          "lamp_pixels": 2513,
+          "rain_pixels": 115689,
+          "rain_gt_mae": 0.09513139724731445,
+          "ddim_eta": 0.0
+        },
+        "Stage2": {
+          "dark_luma_drift_median": 0.15068508684635162,
+          "dark_luma_drift_mae": 0.16668052971363068,
+          "lamp_luma_mae": 0.1100439578294754,
+          "lamp_chroma_mae": 0.04979250580072403,
+          "rain_detail_energy": 0.04941679909825325,
+          "nonrain_psnr": 16.614140543482016,
+          "dark_pixels": 37734,
+          "lamp_pixels": 2513,
+          "rain_pixels": 115689,
+          "rain_gt_mae": 0.1032806783914566,
+          "ddim_eta": 0.0
+        },
+        "Stage2_zero_guide": {
+          "dark_luma_drift_median": 0.1998693197965622,
+          "dark_luma_drift_mae": 0.21455849707126617,
+          "lamp_luma_mae": 0.10825279355049133,
+          "lamp_chroma_mae": 0.04514739662408829,
+          "rain_detail_energy": 0.04922889918088913,
+          "nonrain_psnr": 14.69749094047437,
+          "dark_pixels": 37734,
+          "lamp_pixels": 2513,
+          "rain_pixels": 115689,
+          "rain_gt_mae": 0.1319831907749176,
+          "ddim_eta": 0.0
+        }
+      },
+      "comparison_png": "hri_00002.png",
+      "stage2_vs_zero_guide_rain_diff": 0.04544689133763313
+    },
+    {
+      "id": "hri_00003",
+      "source": "hri",
+      "background": "clean/japanesestreet/camera9/background/frame_0060.jpg",
+      "ground_truth": "rainy/japanesestreet/camera9/50mm/wind_0_0_0_0/rainy_image/frame_0060.png",
+      "intensity": "50",
+      "crop_origin": [
+        768,
+        256
+      ],
+      "arms": {
+        "B0_eta1": {
+          "dark_luma_drift_median": 0.20233425498008728,
+          "dark_luma_drift_mae": 0.21019648015499115,
+          "lamp_luma_mae": 0.11881309747695923,
+          "lamp_chroma_mae": 0.05690525472164154,
+          "rain_detail_energy": 0.04808327928185463,
+          "nonrain_psnr": 15.564127663389172,
+          "dark_pixels": 33351,
+          "lamp_pixels": 2512,
+          "rain_pixels": 128270,
+          "rain_gt_mae": 0.1206345409154892,
+          "ddim_eta": 1.0
+        },
+        "B1_eta0": {
+          "dark_luma_drift_median": 0.25863155722618103,
+          "dark_luma_drift_mae": 0.26685601472854614,
+          "lamp_luma_mae": 0.11518888920545578,
+          "lamp_chroma_mae": 0.07464272528886795,
+          "rain_detail_energy": 0.056371379643678665,
+          "nonrain_psnr": 13.335007843323158,
+          "dark_pixels": 33351,
+          "lamp_pixels": 2512,
+          "rain_pixels": 128270,
+          "rain_gt_mae": 0.16470682621002197,
+          "ddim_eta": 0.0
+        },
+        "Stage1": {
+          "dark_luma_drift_median": 0.049578242003917694,
+          "dark_luma_drift_mae": 0.06344226747751236,
+          "lamp_luma_mae": 0.1456030309200287,
+          "lamp_chroma_mae": 0.0630481094121933,
+          "rain_detail_energy": 0.04304484277963638,
+          "nonrain_psnr": 22.51004993909767,
+          "dark_pixels": 33351,
+          "lamp_pixels": 2512,
+          "rain_pixels": 128270,
+          "rain_gt_mae": 0.09429778903722763,
+          "ddim_eta": 0.0
+        },
+        "Stage2": {
+          "dark_luma_drift_median": 0.1470755934715271,
+          "dark_luma_drift_mae": 0.16275815665721893,
+          "lamp_luma_mae": 0.11317171901464462,
+          "lamp_chroma_mae": 0.05063590407371521,
+          "rain_detail_energy": 0.05088095739483833,
+          "nonrain_psnr": 16.888670446209787,
+          "dark_pixels": 33351,
+          "lamp_pixels": 2512,
+          "rain_pixels": 128270,
+          "rain_gt_mae": 0.09898659586906433,
+          "ddim_eta": 0.0
+        },
+        "Stage2_zero_guide": {
+          "dark_luma_drift_median": 0.19353556632995605,
+          "dark_luma_drift_mae": 0.20818793773651123,
+          "lamp_luma_mae": 0.10817009210586548,
+          "lamp_chroma_mae": 0.04524708539247513,
+          "rain_detail_energy": 0.05065615475177765,
+          "nonrain_psnr": 15.009203725571362,
+          "dark_pixels": 33351,
+          "lamp_pixels": 2512,
+          "rain_pixels": 128270,
+          "rain_gt_mae": 0.12652970850467682,
+          "ddim_eta": 0.0
+        }
+      },
+      "comparison_png": "hri_00003.png",
+      "stage2_vs_zero_guide_rain_diff": 0.044261544942855835
+    },
+    {
+      "id": "hri_00004",
+      "source": "hri",
+      "background": "clean/japanesestreet/camera9/background/frame_0080.jpg",
+      "ground_truth": "rainy/japanesestreet/camera9/100mm/wind_0_0_0_0/rainy_image/frame_0080.png",
+      "intensity": "100",
+      "crop_origin": [
+        768,
+        256
+      ],
+      "arms": {
+        "B0_eta1": {
+          "dark_luma_drift_median": 0.22260162234306335,
+          "dark_luma_drift_mae": 0.2301173061132431,
+          "lamp_luma_mae": 0.14017125964164734,
+          "lamp_chroma_mae": 0.06561518460512161,
+          "rain_detail_energy": 0.04915856942534447,
+          "nonrain_psnr": 14.934209921208883,
+          "dark_pixels": 29745,
+          "lamp_pixels": 2511,
+          "rain_pixels": 143140,
+          "rain_gt_mae": 0.10919659584760666,
+          "ddim_eta": 1.0
+        },
+        "B1_eta0": {
+          "dark_luma_drift_median": 0.2739502191543579,
+          "dark_luma_drift_mae": 0.2799753248691559,
+          "lamp_luma_mae": 0.12868428230285645,
+          "lamp_chroma_mae": 0.08570750057697296,
+          "rain_detail_energy": 0.05559004098176956,
+          "nonrain_psnr": 13.0826114385201,
+          "dark_pixels": 29745,
+          "lamp_pixels": 2511,
+          "rain_pixels": 143140,
+          "rain_gt_mae": 0.142266184091568,
+          "ddim_eta": 0.0
+        },
+        "Stage1": {
+          "dark_luma_drift_median": 0.0476803258061409,
+          "dark_luma_drift_mae": 0.06105159968137741,
+          "lamp_luma_mae": 0.1973796784877777,
+          "lamp_chroma_mae": 0.07243366539478302,
+          "rain_detail_energy": 0.04231754317879677,
+          "nonrain_psnr": 22.449867634548795,
+          "dark_pixels": 29745,
+          "lamp_pixels": 2511,
+          "rain_pixels": 143140,
+          "rain_gt_mae": 0.12217468023300171,
+          "ddim_eta": 0.0
+        },
+        "Stage2": {
+          "dark_luma_drift_median": 0.14618775248527527,
+          "dark_luma_drift_mae": 0.16161660850048065,
+          "lamp_luma_mae": 0.13377472758293152,
+          "lamp_chroma_mae": 0.05699991434812546,
+          "rain_detail_energy": 0.049467939883470535,
+          "nonrain_psnr": 17.209894175499663,
+          "dark_pixels": 29745,
+          "lamp_pixels": 2511,
+          "rain_pixels": 143140,
+          "rain_gt_mae": 0.08673015236854553,
+          "ddim_eta": 0.0
+        },
+        "Stage2_zero_guide": {
+          "dark_luma_drift_median": 0.19171342253684998,
+          "dark_luma_drift_mae": 0.2057415395975113,
+          "lamp_luma_mae": 0.11864953488111496,
+          "lamp_chroma_mae": 0.051473770290613174,
+          "rain_detail_energy": 0.0499919056892395,
+          "nonrain_psnr": 15.331139297034401,
+          "dark_pixels": 29745,
+          "lamp_pixels": 2511,
+          "rain_pixels": 143140,
+          "rain_gt_mae": 0.10284660756587982,
+          "ddim_eta": 0.0
+        }
+      },
+      "comparison_png": "hri_00004.png",
+      "stage2_vs_zero_guide_rain_diff": 0.04334382340312004
+    }
+  ],
+  "by_intensity": {
+    "real": {
+      "10": {
+        "samples": 2,
+        "rain_detail_energy": {
+          "B0_eta1": 0.046140313148498535,
+          "B1_eta0": 0.04889031499624252,
+          "Stage1": 0.04128659423440695,
+          "Stage2": 0.044812122359871864,
+          "Stage2_zero_guide": 0.04460329934954643
+        },
+        "stage2_vs_zero_guide_rain_diff": 0.07724301144480705
+      },
+      "50": {
+        "samples": 2,
+        "rain_detail_energy": {
+          "B0_eta1": 0.049773797392845154,
+          "B1_eta0": 0.04998716339468956,
+          "Stage1": 0.04115444794297218,
+          "Stage2": 0.045904471538960934,
+          "Stage2_zero_guide": 0.045580971986055374
+        },
+        "stage2_vs_zero_guide_rain_diff": 0.06428487040102482
+      },
+      "100": {
+        "samples": 2,
+        "rain_detail_energy": {
+          "B0_eta1": 0.04904724098742008,
+          "B1_eta0": 0.05305670201778412,
+          "Stage1": 0.04369958769530058,
+          "Stage2": 0.04851242154836655,
+          "Stage2_zero_guide": 0.047772618010640144
+        },
+        "stage2_vs_zero_guide_rain_diff": 0.05964003875851631
+      }
+    },
+    "hri": {
+      "25": {
+        "samples": 2,
+        "rain_detail_energy": {
+          "B0_eta1": 0.05087096989154816,
+          "B1_eta0": 0.05704848654568195,
+          "Stage1": 0.042609717696905136,
+          "Stage2": 0.05106944404542446,
+          "Stage2_zero_guide": 0.05066029913723469
+        },
+        "stage2_vs_zero_guide_rain_diff": 0.0446211863309145
+      },
+      "50": {
+        "samples": 2,
+        "rain_detail_energy": {
+          "B0_eta1": 0.048375098034739494,
+          "B1_eta0": 0.05560860224068165,
+          "Stage1": 0.04251852631568909,
+          "Stage2": 0.05014887824654579,
+          "Stage2_zero_guide": 0.04994252696633339
+        },
+        "stage2_vs_zero_guide_rain_diff": 0.044854218140244484
+      },
+      "100": {
+        "samples": 1,
+        "rain_detail_energy": {
+          "B0_eta1": 0.04915856942534447,
+          "B1_eta0": 0.05559004098176956,
+          "Stage1": 0.04231754317879677,
+          "Stage2": 0.049467939883470535,
+          "Stage2_zero_guide": 0.0499919056892395
+        },
+        "stage2_vs_zero_guide_rain_diff": 0.04334382340312004
+      }
+    }
+  }
+}

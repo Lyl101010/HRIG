@@ -1,0 +1,30 @@
+{
+  "seed": 42,
+  "image_root": "/root/autodl-tmp/phase1_scripts/phase1_inputs/inputs",
+  "clear": [
+    "03_tree_lined_night_road.png",
+    "01_warm_yellow_street.png",
+    "02_modern_city_road.png"
+  ],
+  "rainy_reference": [],
+  "masks": [
+    {
+      "source": "wind_0/light/hri_citystreet_10mm_frame0010.png",
+      "intensity": "light",
+      "wind": "0",
+      "path": "rain_streaks_512/001_hri_citystreet_10mm_frame0010.png"
+    },
+    {
+      "source": "wind_0/medium/hri_citystreet_50mm_frame0010.png",
+      "intensity": "medium",
+      "wind": "0",
+      "path": "rain_streaks_512/002_hri_citystreet_50mm_frame0010.png"
+    },
+    {
+      "source": "wind_0/heavy/hri_citystreet_100mm_frame0010.png",
+      "intensity": "heavy",
+      "wind": "0",
+      "path": "rain_streaks_512/003_hri_citystreet_100mm_frame0010.png"
+    }
+  ]
+}

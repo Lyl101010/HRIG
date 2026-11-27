@@ -1,0 +1,20 @@
+{
+  "source_repository": "https://github.com/ShenZheng2000/TPSeNCE",
+  "source_commit": "d0b8e765d3fe95288f5697ff4779441042b9abb6",
+  "source_method_start_line": 210,
+  "pytorch": "2.13.0+cpu",
+  "device": "cpu",
+  "scope": "Released compute_T_loss method, simplified frozen discriminator, synthetic tensors; not full training or GPU benchmarking",
+  "original": {
+    "tps_value": 2.0,
+    "tps_requires_grad": false,
+    "tps_gradient_to_generator_scalar": null,
+    "combined_gradient_to_generator_scalar": 4.0
+  },
+  "remove_detach_in_memory_only": {
+    "tps_value": 2.0,
+    "tps_requires_grad": true,
+    "tps_gradient_to_generator_scalar": 2.0,
+    "combined_gradient_to_generator_scalar": 6.0
+  }
+}
